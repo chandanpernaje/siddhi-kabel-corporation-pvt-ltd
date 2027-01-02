@@ -1,0 +1,3614 @@
+{
+  "1119752": {
+    "cores": "2 x 0.5",
+    "od": "4.8 mm",
+    "copper": "9.6 kg/km",
+    "weight": "35 kg/km"
+  },
+  "1119003": {
+    "cores": "3 G 0.5",
+    "od": "5.1 mm",
+    "copper": "14.4 kg/km",
+    "weight": "42 kg/km"
+  },
+  "1119753": {
+    "cores": "3 x 0.5",
+    "od": "5.1 mm",
+    "copper": "14.4 kg/km",
+    "weight": "42 kg/km"
+  },
+  "1119004": {
+    "cores": "4 G 0.5",
+    "od": "5.7 mm",
+    "copper": "19.2 kg/km",
+    "weight": "54 kg/km"
+  },
+  "1119754": {
+    "cores": "4 x 0.5",
+    "od": "5.7 mm",
+    "copper": "19.2 kg/km",
+    "weight": "54 kg/km"
+  },
+  "1119005": {
+    "cores": "5 G 0.5",
+    "od": "6.2 mm",
+    "copper": "24 kg/km",
+    "weight": "63 kg/km"
+  },
+  "1119755": {
+    "cores": "5 x 0.5",
+    "od": "6.2 mm",
+    "copper": "24 kg/km",
+    "weight": "63 kg/km"
+  },
+  "1119007": {
+    "cores": "7 G 0.5",
+    "od": "6.7 mm",
+    "copper": "33.6 kg/km",
+    "weight": "81 kg/km"
+  },
+  "1119757": {
+    "cores": "7 x 0.5",
+    "od": "6.7 mm",
+    "copper": "33.6 kg/km",
+    "weight": "81 kg/km"
+  },
+  "1119010": {
+    "cores": "10 G 0.5",
+    "od": "8.6 mm",
+    "copper": "48 kg/km",
+    "weight": "116 kg/km"
+  },
+  "1119012": {
+    "cores": "12 G 0.5",
+    "od": "8.9 mm",
+    "copper": "58 kg/km",
+    "weight": "131 kg/km"
+  },
+  "1119014": {
+    "cores": "14 G 0.5",
+    "od": "9.5 mm",
+    "copper": "67 kg/km",
+    "weight": "153 kg/km"
+  },
+  "1119018": {
+    "cores": "18 G 0.5",
+    "od": "10.5 mm",
+    "copper": "86.4 kg/km",
+    "weight": "188 kg/km"
+  },
+  "1119021": {
+    "cores": "21 G 0.5",
+    "od": "11.7 mm",
+    "copper": "101 kg/km",
+    "weight": "221 kg/km"
+  },
+  "1119025": {
+    "cores": "25 G 0.5",
+    "od": "12.4 mm",
+    "copper": "120 kg/km",
+    "weight": "261 kg/km"
+  },
+  "1119030": {
+    "cores": "30 G 0.5",
+    "od": "13.3 mm",
+    "copper": "144 kg/km",
+    "weight": "304 kg/km"
+  },
+  "1119035": {
+    "cores": "35 G 0.5",
+    "od": "14.5 mm",
+    "copper": "168 kg/km",
+    "weight": "356 kg/km"
+  },
+  "1119040": {
+    "cores": "40 G 0.5",
+    "od": "15.4 mm",
+    "copper": "192 kg/km",
+    "weight": "400 kg/km"
+  },
+  "1119052": {
+    "cores": "52 G 0.5",
+    "od": "17.3 mm",
+    "copper": "250 kg/km",
+    "weight": "517 kg/km"
+  },
+  "1119061": {
+    "cores": "61 G 0.5",
+    "od": "18.5 mm",
+    "copper": "293 kg/km",
+    "weight": "603 kg/km"
+  },
+  "1119065": {
+    "cores": "65 G 0.5",
+    "od": "19.6 mm",
+    "copper": "312 kg/km",
+    "weight": "644 kg/km"
+  },
+  "1119080": {
+    "cores": "80 G 0.5",
+    "od": "21.1 mm",
+    "copper": "384 kg/km",
+    "weight": "780 kg/km"
+  },
+  "1119100": {
+    "cores": "100 G 0.5",
+    "od": "23.6 mm",
+    "copper": "480 kg/km",
+    "weight": "975 kg/km"
+  },
+  "1119802": {
+    "cores": "2 x 0.75",
+    "od": "5.4 mm",
+    "copper": "14.4 kg/km",
+    "weight": "45 kg/km"
+  },
+  "1119103": {
+    "cores": "3 G 0.75",
+    "od": "5.7 mm",
+    "copper": "21.6 kg/km",
+    "weight": "55 kg/km"
+  },
+  "1119803": {
+    "cores": "3 x 0.75",
+    "od": "5.7 mm",
+    "copper": "21.6 kg/km",
+    "weight": "55 kg/km"
+  },
+  "1119104": {
+    "cores": "4 G 0.75",
+    "od": "6.2 mm",
+    "copper": "28.8 kg/km",
+    "weight": "66 kg/km"
+  },
+  "1119804": {
+    "cores": "4 x 0.75",
+    "od": "6.2 mm",
+    "copper": "28.8 kg/km",
+    "weight": "66 kg/km"
+  },
+  "1119105": {
+    "cores": "5 G 0.75",
+    "od": "6.7 mm",
+    "copper": "36 kg/km",
+    "weight": "79 kg/km"
+  },
+  "1119805": {
+    "cores": "5 x 0.75",
+    "od": "6.7 mm",
+    "copper": "36 kg/km",
+    "weight": "79 kg/km"
+  },
+  "1119107": {
+    "cores": "7 G 0.75",
+    "od": "7.3 mm",
+    "copper": "50 kg/km",
+    "weight": "101 kg/km"
+  },
+  "1119807": {
+    "cores": "7 x 0.75",
+    "od": "7.3 mm",
+    "copper": "50 kg/km",
+    "weight": "101 kg/km"
+  },
+  "1119109": {
+    "cores": "9 G 0.75",
+    "od": "9.4 mm",
+    "copper": "65 kg/km",
+    "weight": "137 kg/km"
+  },
+  "1119110": {
+    "cores": "10 G 0.75",
+    "od": "9.6 mm",
+    "copper": "72 kg/km",
+    "weight": "150 kg/km"
+  },
+  "1119112": {
+    "cores": "12 G 0.75",
+    "od": "9.9 mm",
+    "copper": "86 kg/km",
+    "weight": "171 kg/km"
+  },
+  "1119812": {
+    "cores": "12 x 0.75",
+    "od": "9.9 mm",
+    "copper": "86 kg/km",
+    "weight": "171 kg/km"
+  },
+  "1119115": {
+    "cores": "15 G 0.75",
+    "od": "10.9 mm",
+    "copper": "108 kg/km",
+    "weight": "209 kg/km"
+  },
+  "1119117": {
+    "cores": "15 x 0.75",
+    "od": "10.9 mm",
+    "copper": "108 kg/km",
+    "weight": "209 kg/km"
+  },
+  "1119116": {
+    "cores": "16 G 0.75",
+    "od": "11.1 mm",
+    "copper": "115.2 kg/km",
+    "weight": "220 kg/km"
+  },
+  "1119118": {
+    "cores": "18 G 0.75",
+    "od": "11.7 mm",
+    "copper": "130 kg/km",
+    "weight": "244 kg/km"
+  },
+  "1119121": {
+    "cores": "21 G 0.75",
+    "od": "13 mm",
+    "copper": "151 kg/km",
+    "weight": "286 kg/km"
+  },
+  "1119125": {
+    "cores": "25 G 0.75",
+    "od": "13.8 mm",
+    "copper": "180 kg/km",
+    "weight": "337 kg/km"
+  },
+  "1119126": {
+    "cores": "26 G 0.75",
+    "od": "14.2 mm",
+    "copper": "187.2 kg/km",
+    "weight": "350 kg/km"
+  },
+  "1119134": {
+    "cores": "34 G 0.75",
+    "od": "15.9 mm",
+    "copper": "245 kg/km",
+    "weight": "448 kg/km"
+  },
+  "1119141": {
+    "cores": "41 G 0.75",
+    "od": "17.4 mm",
+    "copper": "296 kg/km",
+    "weight": "538 kg/km"
+  },
+  "1119150": {
+    "cores": "50 G 0.75",
+    "od": "19.2 mm",
+    "copper": "360 kg/km",
+    "weight": "648 kg/km"
+  },
+  "1119151": {
+    "cores": "51 G 0.75",
+    "od": "19.2 mm",
+    "copper": "367 kg/km",
+    "weight": "646 kg/km"
+  },
+  "1119161": {
+    "cores": "61 G 0.75",
+    "od": "20.5 mm",
+    "copper": "439 kg/km",
+    "weight": "779 kg/km"
+  },
+  "1119165": {
+    "cores": "65 G 0.75",
+    "od": "21.8 mm",
+    "copper": "468 kg/km",
+    "weight": "832 kg/km"
+  },
+  "1119180": {
+    "cores": "80 G 0.75",
+    "od": "23.6 mm",
+    "copper": "576 kg/km",
+    "weight": "1019 kg/km"
+  },
+  "1119200": {
+    "cores": "100 G 0.75",
+    "od": "26.4 mm",
+    "copper": "718 kg/km",
+    "weight": "1271 kg/km"
+  },
+  "1119852": {
+    "cores": "2 x 1.0",
+    "od": "5.7 mm",
+    "copper": "19.2 kg/km",
+    "weight": "53 kg/km"
+  },
+  "1119203": {
+    "cores": "3 G 1.0",
+    "od": "6 mm",
+    "copper": "28.8 kg/km",
+    "weight": "65 kg/km"
+  },
+  "1119853": {
+    "cores": "3 x 1.0",
+    "od": "6 mm",
+    "copper": "28.8 kg/km",
+    "weight": "65 kg/km"
+  },
+  "1119204": {
+    "cores": "4 G 1.0",
+    "od": "6.5 mm",
+    "copper": "38.4 kg/km",
+    "weight": "79 kg/km"
+  },
+  "1119854": {
+    "cores": "4 x 1.0",
+    "od": "6.5 mm",
+    "copper": "38.4 kg/km",
+    "weight": "79 kg/km"
+  },
+  "1119205": {
+    "cores": "5 G 1.0",
+    "od": "7.1 mm",
+    "copper": "48 kg/km",
+    "weight": "94 kg/km"
+  },
+  "1119855": {
+    "cores": "5 x 1.0",
+    "od": "7.1 mm",
+    "copper": "48 kg/km",
+    "weight": "94 kg/km"
+  },
+  "1119206": {
+    "cores": "6 G 1.0",
+    "od": "8 mm",
+    "copper": "58 kg/km",
+    "weight": "113 kg/km"
+  },
+  "1119207": {
+    "cores": "7 G 1.0",
+    "od": "8 mm",
+    "copper": "67 kg/km",
+    "weight": "126 kg/km"
+  },
+  "1119857": {
+    "cores": "7 x 1.0",
+    "od": "8 mm",
+    "copper": "67 kg/km",
+    "weight": "126 kg/km"
+  },
+  "1119208": {
+    "cores": "8 G 1.0",
+    "od": "9.5 mm",
+    "copper": "77 kg/km",
+    "weight": "149 kg/km"
+  },
+  "1119209": {
+    "cores": "9 G 1.0",
+    "od": "10 mm",
+    "copper": "86 kg/km",
+    "weight": "164 kg/km"
+  },
+  "1119210": {
+    "cores": "10 G 1.0",
+    "od": "10.2 mm",
+    "copper": "96 kg/km",
+    "weight": "180 kg/km"
+  },
+  "1119212": {
+    "cores": "12 G 1.0",
+    "od": "10.5 mm",
+    "copper": "115 kg/km",
+    "weight": "205 kg/km"
+  },
+  "1119862": {
+    "cores": "12 x 1.0",
+    "od": "10.5 mm",
+    "copper": "115 kg/km",
+    "weight": "205 kg/km"
+  },
+  "1119214": {
+    "cores": "14 G 1.0",
+    "od": "11.2 mm",
+    "copper": "134 kg/km",
+    "weight": "238 kg/km"
+  },
+  "1119216": {
+    "cores": "16 G 1.0",
+    "od": "11.8 mm",
+    "copper": "153.6 kg/km",
+    "weight": "266 kg/km"
+  },
+  "1119218": {
+    "cores": "18 G 1.0",
+    "od": "12.7 mm",
+    "copper": "173 kg/km",
+    "weight": "320 kg/km"
+  },
+  "1119868": {
+    "cores": "18 x 1.0",
+    "od": "12.7 mm",
+    "copper": "173 kg/km",
+    "weight": "320 kg/km"
+  },
+  "1119220": {
+    "cores": "20 G 1.0",
+    "od": "13.4 mm",
+    "copper": "192 kg/km",
+    "weight": "330 kg/km"
+  },
+  "1119870": {
+    "cores": "20 x 1.0",
+    "od": "13.4 mm",
+    "copper": "192 kg/km",
+    "weight": "330 kg/km"
+  },
+  "1119225": {
+    "cores": "25 G 1.0",
+    "od": "14.7 mm",
+    "copper": "240 kg/km",
+    "weight": "408 kg/km"
+  },
+  "1119226": {
+    "cores": "26 G 1.0",
+    "od": "15.1 mm",
+    "copper": "249 kg/km",
+    "weight": "424 kg/km"
+  },
+  "1119234": {
+    "cores": "34 G 1.0",
+    "od": "17.1 mm",
+    "copper": "326 kg/km",
+    "weight": "551 kg/km"
+  },
+  "1119236": {
+    "cores": "36 G 1.0",
+    "od": "17.4 mm",
+    "copper": "346 kg/km",
+    "weight": "578 kg/km"
+  },
+  "1119241": {
+    "cores": "41 G 1.0",
+    "od": "18.8 mm",
+    "copper": "394 kg/km",
+    "weight": "661 kg/km"
+  },
+  "1119250": {
+    "cores": "50 G 1.0",
+    "od": "20.6 mm",
+    "copper": "480 kg/km",
+    "weight": "797 kg/km"
+  },
+  "1119256": {
+    "cores": "56 G 1.0",
+    "od": "21.4 mm",
+    "copper": "538 kg/km",
+    "weight": "888 kg/km"
+  },
+  "1119261": {
+    "cores": "61 G 1.0",
+    "od": "22.1 mm",
+    "copper": "586 kg/km",
+    "weight": "958 kg/km"
+  },
+  "1119265": {
+    "cores": "65 G 1.0",
+    "od": "23.6 mm",
+    "copper": "624 kg/km",
+    "weight": "1033 kg/km"
+  },
+  "1119280": {
+    "cores": "80 G 1.0",
+    "od": "25.3 mm",
+    "copper": "768 kg/km",
+    "weight": "1251 kg/km"
+  },
+  "1119300": {
+    "cores": "100 G 1.0",
+    "od": "28.3 mm",
+    "copper": "960 kg/km",
+    "weight": "1560 kg/km"
+  },
+  "1119902": {
+    "cores": "2 x 1.5",
+    "od": "6.3 mm",
+    "copper": "29 kg/km",
+    "weight": "68 kg/km"
+  },
+  "1119303": {
+    "cores": "3 G 1.5",
+    "od": "6.7 mm",
+    "copper": "43 kg/km",
+    "weight": "84 kg/km"
+  },
+  "1119903": {
+    "cores": "3 x 1.5",
+    "od": "6.7 mm",
+    "copper": "43 kg/km",
+    "weight": "84 kg/km"
+  },
+  "1119304": {
+    "cores": "4 G 1.5",
+    "od": "7.2 mm",
+    "copper": "58 kg/km",
+    "weight": "104 kg/km"
+  },
+  "1119904": {
+    "cores": "4 x 1.5",
+    "od": "7.2 mm",
+    "copper": "58 kg/km",
+    "weight": "104 kg/km"
+  },
+  "1119305": {
+    "cores": "5 G 1.5",
+    "od": "8.1 mm",
+    "copper": "72 kg/km",
+    "weight": "128 kg/km"
+  },
+  "1119905": {
+    "cores": "5 x 1.5",
+    "od": "8.1 mm",
+    "copper": "72 kg/km",
+    "weight": "128 kg/km"
+  },
+  "1119306": {
+    "cores": "6 G 1.5",
+    "od": "8.4 mm",
+    "copper": "86.4 kg/km",
+    "weight": "157 kg/km"
+  },
+  "1119307": {
+    "cores": "7 G 1.5",
+    "od": "8.9 mm",
+    "copper": "101 kg/km",
+    "weight": "166 kg/km"
+  },
+  "1119907": {
+    "cores": "7 x 1.5",
+    "od": "8.9 mm",
+    "copper": "101 kg/km",
+    "weight": "166 kg/km"
+  },
+  "1119308": {
+    "cores": "8 G 1.5",
+    "od": "10.6 mm",
+    "copper": "115 kg/km",
+    "weight": "210 kg/km"
+  },
+  "1119313": {
+    "cores": "8 x 1.5",
+    "od": "10.6 mm",
+    "copper": "116 kg/km",
+    "weight": "210 kg/km"
+  },
+  "1119309": {
+    "cores": "9 G 1.5",
+    "od": "11.4 mm",
+    "copper": "130 kg/km",
+    "weight": "221 kg/km"
+  },
+  "1119310": {
+    "cores": "10 G 1.5",
+    "od": "11.6 mm",
+    "copper": "143 kg/km",
+    "weight": "243 kg/km"
+  },
+  "1119311": {
+    "cores": "11 G 1.5",
+    "od": "11.6 mm",
+    "copper": "158 kg/km",
+    "weight": "258 kg/km"
+  },
+  "1119312": {
+    "cores": "12 G 1.5",
+    "od": "12 mm",
+    "copper": "173 kg/km",
+    "weight": "279 kg/km"
+  },
+  "1119912": {
+    "cores": "12 x 1.5",
+    "od": "12 mm",
+    "copper": "173 kg/km",
+    "weight": "279 kg/km"
+  },
+  "1119314": {
+    "cores": "14 G 1.5",
+    "od": "12.7 mm",
+    "copper": "202 kg/km",
+    "weight": "323 kg/km"
+  },
+  "1119316": {
+    "cores": "16 G 1.5",
+    "od": "13.4 mm",
+    "copper": "230.4 kg/km",
+    "weight": "361 kg/km"
+  },
+  "1119318": {
+    "cores": "18 G 1.5",
+    "od": "14.4 mm",
+    "copper": "259 kg/km",
+    "weight": "407 kg/km"
+  },
+  "1119321": {
+    "cores": "21 G 1.5",
+    "od": "15.7 mm",
+    "copper": "302 kg/km",
+    "weight": "469 kg/km"
+  },
+  "1119325": {
+    "cores": "25 G 1.5",
+    "od": "16.9 mm",
+    "copper": "360 kg/km",
+    "weight": "560 kg/km"
+  },
+  "1119326": {
+    "cores": "26 G 1.5",
+    "od": "17.3 mm",
+    "copper": "374.4 kg/km",
+    "weight": "582 kg/km"
+  },
+  "1119332": {
+    "cores": "32 G 1.5",
+    "od": "18.7 mm",
+    "copper": "461 kg/km",
+    "weight": "704 kg/km"
+  },
+  "1119334": {
+    "cores": "34 G 1.5",
+    "od": "19.4 mm",
+    "copper": "490 kg/km",
+    "weight": "746 kg/km"
+  },
+  "1119341": {
+    "cores": "41 G 1.5",
+    "od": "21.3 mm",
+    "copper": "591 kg/km",
+    "weight": "895 kg/km"
+  },
+  "1119350": {
+    "cores": "50 G 1.5",
+    "od": "23.5 mm",
+    "copper": "720 kg/km",
+    "weight": "1089 kg/km"
+  },
+  "1119361": {
+    "cores": "61 G 1.5",
+    "od": "25.2 mm",
+    "copper": "878 kg/km",
+    "weight": "1309 kg/km"
+  },
+  "1119365": {
+    "cores": "65 G 1.5",
+    "od": "26.7 mm",
+    "copper": "936 kg/km",
+    "weight": "1398 kg/km"
+  },
+  "1119952": {
+    "cores": "2 x 2.5",
+    "od": "7.5 mm",
+    "copper": "48 kg/km",
+    "weight": "101 kg/km"
+  },
+  "1119403": {
+    "cores": "3 G 2.5",
+    "od": "8.1 mm",
+    "copper": "72 kg/km",
+    "weight": "132 kg/km"
+  },
+  "1119404": {
+    "cores": "4 G 2.5",
+    "od": "8.9 mm",
+    "copper": "96 kg/km",
+    "weight": "163 kg/km"
+  },
+  "1119405": {
+    "cores": "5 G 2.5",
+    "od": "10 mm",
+    "copper": "120 kg/km",
+    "weight": "200 kg/km"
+  },
+  "1119407": {
+    "cores": "7 G 2.5",
+    "od": "11.1 mm",
+    "copper": "168 kg/km",
+    "weight": "267 kg/km"
+  },
+  "1119412": {
+    "cores": "12 G 2.5",
+    "od": "14.8 mm",
+    "copper": "288 kg/km",
+    "weight": "445 kg/km"
+  },
+  "1119414": {
+    "cores": "14 G 2.5",
+    "od": "15.8 mm",
+    "copper": "336 kg/km",
+    "weight": "515 kg/km"
+  },
+  "1119418": {
+    "cores": "18 G 2.5",
+    "od": "17.8 mm",
+    "copper": "432 kg/km",
+    "weight": "648 kg/km"
+  },
+  "1119425": {
+    "cores": "25 G 2.5",
+    "od": "20.8 mm",
+    "copper": "600 kg/km",
+    "weight": "890 kg/km"
+  },
+  "1119434": {
+    "cores": "34 G 2.5",
+    "od": "24.4 mm",
+    "copper": "816 kg/km",
+    "weight": "1208 kg/km"
+  },
+  "1119450": {
+    "cores": "50 G 2.5",
+    "od": "29.4 mm",
+    "copper": "1200 kg/km",
+    "weight": "1754 kg/km"
+  },
+  "1119503": {
+    "cores": "3 G 4.0",
+    "od": "9.9 mm",
+    "copper": "115 kg/km",
+    "weight": "201 kg/km"
+  },
+  "1119504": {
+    "cores": "4 G 4.0",
+    "od": "10.8 mm",
+    "copper": "154 kg/km",
+    "weight": "249 kg/km"
+  },
+  "1119505": {
+    "cores": "5 G 4.0",
+    "od": "12.1 mm",
+    "copper": "192 kg/km",
+    "weight": "294 kg/km"
+  },
+  "1119507": {
+    "cores": "7 G 4.0",
+    "od": "13.4 mm",
+    "copper": "269 kg/km",
+    "weight": "407 kg/km"
+  },
+  "1119511": {
+    "cores": "11 G 4.0",
+    "od": "17.6 mm",
+    "copper": "422 kg/km",
+    "weight": "634 kg/km"
+  },
+  "1119512": {
+    "cores": "12 G 4.0",
+    "od": "18.1 mm",
+    "copper": "461 kg/km",
+    "weight": "660 kg/km"
+  },
+  "1119603": {
+    "cores": "3 G 6.0",
+    "od": "11.7 mm",
+    "copper": "172.8 kg/km",
+    "weight": "289 kg/km"
+  },
+  "1119604": {
+    "cores": "4 G 6.0",
+    "od": "13 mm",
+    "copper": "230 kg/km",
+    "weight": "365 kg/km"
+  },
+  "1119605": {
+    "cores": "5 G 6.0",
+    "od": "14.5 mm",
+    "copper": "288 kg/km",
+    "weight": "447 kg/km"
+  },
+  "1119607": {
+    "cores": "7 G 6.0",
+    "od": "16 mm",
+    "copper": "403 kg/km",
+    "weight": "600 kg/km"
+  },
+  "1119613": {
+    "cores": "3 G 10.0",
+    "od": "14.6 mm",
+    "copper": "288 kg/km",
+    "weight": "466 kg/km"
+  },
+  "1119614": {
+    "cores": "4 G 10.0",
+    "od": "16.2 mm",
+    "copper": "384 kg/km",
+    "weight": "590 kg/km"
+  },
+  "1119615": {
+    "cores": "5 G 10.0",
+    "od": "18.1 mm",
+    "copper": "480 kg/km",
+    "weight": "722 kg/km"
+  },
+  "1119617": {
+    "cores": "7 G 10.0",
+    "od": "20 mm",
+    "copper": "672 kg/km",
+    "weight": "968 kg/km"
+  },
+  "1119624": {
+    "cores": "4 G 16.0",
+    "od": "18.8 mm",
+    "copper": "614 kg/km",
+    "weight": "1087 kg/km"
+  },
+  "1119625": {
+    "cores": "5 G 16.0",
+    "od": "21.2 mm",
+    "copper": "768 kg/km",
+    "weight": "1370 kg/km"
+  },
+  "1119627": {
+    "cores": "7 G 16.0",
+    "od": "23.4 mm",
+    "copper": "1075 kg/km",
+    "weight": "1779 kg/km"
+  },
+  "1119634": {
+    "cores": "4 G 25.0",
+    "od": "23.5 mm",
+    "copper": "960 kg/km",
+    "weight": "1582 kg/km"
+  },
+  "1119635": {
+    "cores": "5 G 25.0",
+    "od": "26.4 mm",
+    "copper": "1200 kg/km",
+    "weight": "1998 kg/km"
+  },
+  "1119636": {
+    "cores": "7 G 25.0",
+    "od": "29.1 mm",
+    "copper": "1680 kg/km",
+    "weight": "2825 kg/km"
+  },
+  "1119644": {
+    "cores": "4 G 35.0",
+    "od": "26.4 mm",
+    "copper": "1344 kg/km",
+    "weight": "2106 kg/km"
+  },
+  "1119645": {
+    "cores": "5 G 35.0",
+    "od": "29.6 mm",
+    "copper": "1680 kg/km",
+    "weight": "2635 kg/km"
+  },
+  "1125752": {
+    "cores": "2 x 0.5",
+    "od": "7.8 mm",
+    "copper": "10 kg/km",
+    "weight": "87 kg/km"
+  },
+  "1125003": {
+    "cores": "3 G 0.5",
+    "od": "8.1 mm",
+    "copper": "15 kg/km",
+    "weight": "95 kg/km"
+  },
+  "1125004": {
+    "cores": "4 G 0.5",
+    "od": "8.5 mm",
+    "copper": "19.2 kg/km",
+    "weight": "107 kg/km"
+  },
+  "1125005": {
+    "cores": "5 G 0.5",
+    "od": "9.2 mm",
+    "copper": "24 kg/km",
+    "weight": "123 kg/km"
+  },
+  "1125007": {
+    "cores": "7 G 0.5",
+    "od": "9.7 mm",
+    "copper": "33.6 kg/km",
+    "weight": "147 kg/km"
+  },
+  "1125010": {
+    "cores": "10 G 0.5",
+    "od": "11.6 mm",
+    "copper": "48 kg/km",
+    "weight": "196 kg/km"
+  },
+  "1125012": {
+    "cores": "12 G 0.5",
+    "od": "11.9 mm",
+    "copper": "58 kg/km",
+    "weight": "213 kg/km"
+  },
+  "1125014": {
+    "cores": "14 G 0.5",
+    "od": "12.5 mm",
+    "copper": "67 kg/km",
+    "weight": "237 kg/km"
+  },
+  "1125018": {
+    "cores": "18 G 0.5",
+    "od": "13.9 mm",
+    "copper": "86.4 kg/km",
+    "weight": "291 kg/km"
+  },
+  "1125021": {
+    "cores": "21 G 0.5",
+    "od": "14.9 mm",
+    "copper": "101 kg/km",
+    "weight": "332 kg/km"
+  },
+  "1125025": {
+    "cores": "25 G 0.5",
+    "od": "15.6 mm",
+    "copper": "120 kg/km",
+    "weight": "375 kg/km"
+  },
+  "1125030": {
+    "cores": "30 G 0.5",
+    "od": "16.5 mm",
+    "copper": "144 kg/km",
+    "weight": "422 kg/km"
+  },
+  "1125040": {
+    "cores": "40 G 0.5",
+    "od": "18.8 mm",
+    "copper": "192 kg/km",
+    "weight": "545 kg/km"
+  },
+  "1125061": {
+    "cores": "61 G 0.5",
+    "od": "21.9 mm",
+    "copper": "293 kg/km",
+    "weight": "773 kg/km"
+  },
+  "1125802": {
+    "cores": "2 x 0.75",
+    "od": "8.2 mm",
+    "copper": "14.4 kg/km",
+    "weight": "97 kg/km"
+  },
+  "1125103": {
+    "cores": "3 G 0.75",
+    "od": "8.5 mm",
+    "copper": "21.6 kg/km",
+    "weight": "108 kg/km"
+  },
+  "1125104": {
+    "cores": "4 G 0.75",
+    "od": "9.2 mm",
+    "copper": "28.8 kg/km",
+    "weight": "126 kg/km"
+  },
+  "1125105": {
+    "cores": "5 G 0.75",
+    "od": "9.7 mm",
+    "copper": "36 kg/km",
+    "weight": "146 kg/km"
+  },
+  "1125107": {
+    "cores": "7 G 0.75",
+    "od": "10.3 mm",
+    "copper": "50 kg/km",
+    "weight": "172 kg/km"
+  },
+  "1125109": {
+    "cores": "9 G 0.75",
+    "od": "12.4 mm",
+    "copper": "65 kg/km",
+    "weight": "224 kg/km"
+  },
+  "1125112": {
+    "cores": "12 G 0.75",
+    "od": "12.9 mm",
+    "copper": "86 kg/km",
+    "weight": "260 kg/km"
+  },
+  "1125115": {
+    "cores": "15 G 0.75",
+    "od": "14.1 mm",
+    "copper": "108 kg/km",
+    "weight": "315 kg/km"
+  },
+  "1125118": {
+    "cores": "18 G 0.75",
+    "od": "14.9 mm",
+    "copper": "130 kg/km",
+    "weight": "355 kg/km"
+  },
+  "1125125": {
+    "cores": "25 G 0.75",
+    "od": "17 mm",
+    "copper": "180 kg/km",
+    "weight": "465 kg/km"
+  },
+  "1125134": {
+    "cores": "34 G 0.75",
+    "od": "19.3 mm",
+    "copper": "245 kg/km",
+    "weight": "596 kg/km"
+  },
+  "1125150": {
+    "cores": "50 G 0.75",
+    "od": "22.8 mm",
+    "copper": "360 kg/km",
+    "weight": "832 kg/km"
+  },
+  "1125852": {
+    "cores": "2 x 1.0",
+    "od": "8.5 mm",
+    "copper": "19.2 kg/km",
+    "weight": "106 kg/km"
+  },
+  "1125203": {
+    "cores": "3 G 1.0",
+    "od": "8.8 mm",
+    "copper": "28.8 kg/km",
+    "weight": "119 kg/km"
+  },
+  "1125204": {
+    "cores": "4 G 1.0",
+    "od": "9.5 mm",
+    "copper": "38.4 kg/km",
+    "weight": "141 kg/km"
+  },
+  "1125205": {
+    "cores": "5 G 1.0",
+    "od": "10.1 mm",
+    "copper": "48 kg/km",
+    "weight": "164 kg/km"
+  },
+  "1125207": {
+    "cores": "7 G 1.0",
+    "od": "11 mm",
+    "copper": "67 kg/km",
+    "weight": "200 kg/km"
+  },
+  "1125208": {
+    "cores": "8 G 1.0",
+    "od": "12.5 mm",
+    "copper": "77 kg/km",
+    "weight": "234 kg/km"
+  },
+  "1125209": {
+    "cores": "9 G 1.0",
+    "od": "13.2 mm",
+    "copper": "86 kg/km",
+    "weight": "260 kg/km"
+  },
+  "1125212": {
+    "cores": "12 G 1.0",
+    "od": "13.9 mm",
+    "copper": "115 kg/km",
+    "weight": "309 kg/km"
+  },
+  "1125214": {
+    "cores": "14 G 1.0",
+    "od": "14.4 mm",
+    "copper": "134 kg/km",
+    "weight": "345 kg/km"
+  },
+  "1125218": {
+    "cores": "18 G 1.0",
+    "od": "15.9 mm",
+    "copper": "173 kg/km",
+    "weight": "415 kg/km"
+  },
+  "1125220": {
+    "cores": "20 G 1.0",
+    "od": "16.8 mm",
+    "copper": "192 kg/km",
+    "weight": "455 kg/km"
+  },
+  "1125225": {
+    "cores": "25 G 1.0",
+    "od": "18.1 mm",
+    "copper": "240 kg/km",
+    "weight": "548 kg/km"
+  },
+  "1125234": {
+    "cores": "34 G 1.0",
+    "od": "20.5 mm",
+    "copper": "326 kg/km",
+    "weight": "714 kg/km"
+  },
+  "1125241": {
+    "cores": "41 G 1.0",
+    "od": "22.2 mm",
+    "copper": "394 kg/km",
+    "weight": "832 kg/km"
+  },
+  "1125250": {
+    "cores": "50 G 1.0",
+    "od": "24.2 mm",
+    "copper": "480 kg/km",
+    "weight": "987 kg/km"
+  },
+  "1125902": {
+    "cores": "2 x 1.5",
+    "od": "9.3 mm",
+    "copper": "29 kg/km",
+    "weight": "128 kg/km"
+  },
+  "1125303": {
+    "cores": "3 G 1.5",
+    "od": "9.7 mm",
+    "copper": "43 kg/km",
+    "weight": "151 kg/km"
+  },
+  "1125304": {
+    "cores": "4 G 1.5",
+    "od": "10.2 mm",
+    "copper": "58 kg/km",
+    "weight": "173 kg/km"
+  },
+  "1125305": {
+    "cores": "5 G 1.5",
+    "od": "11.1 mm",
+    "copper": "72 kg/km",
+    "weight": "202 kg/km"
+  },
+  "1125307": {
+    "cores": "7 G 1.5",
+    "od": "11.9 mm",
+    "copper": "101 kg/km",
+    "weight": "248 kg/km"
+  },
+  "1125308": {
+    "cores": "8 G 1.5",
+    "od": "14 mm",
+    "copper": "115 kg/km",
+    "weight": "301 kg/km"
+  },
+  "1125312": {
+    "cores": "12 G 1.5",
+    "od": "15.4 mm",
+    "copper": "173 kg/km",
+    "weight": "396 kg/km"
+  },
+  "1125314": {
+    "cores": "14 G 1.5",
+    "od": "15.9 mm",
+    "copper": "202 kg/km",
+    "weight": "438 kg/km"
+  },
+  "1125318": {
+    "cores": "18 G 1.5",
+    "od": "17.6 mm",
+    "copper": "259 kg/km",
+    "weight": "580 kg/km"
+  },
+  "1125325": {
+    "cores": "25 G 1.5",
+    "od": "20.3 mm",
+    "copper": "360 kg/km",
+    "weight": "713 kg/km"
+  },
+  "1125332": {
+    "cores": "32 G 1.5",
+    "od": "22.1 mm",
+    "copper": "461 kg/km",
+    "weight": "876 kg/km"
+  },
+  "1125350": {
+    "cores": "50 G 1.5",
+    "od": "27.1 mm",
+    "copper": "720 kg/km",
+    "weight": "1305 kg/km"
+  },
+  "1125403": {
+    "cores": "3 G 2.5",
+    "od": "11.1 mm",
+    "copper": "72 kg/km",
+    "weight": "206 kg/km"
+  },
+  "1125404": {
+    "cores": "4 G 2.5",
+    "od": "12.1 mm",
+    "copper": "96 kg/km",
+    "weight": "249 kg/km"
+  },
+  "1125405": {
+    "cores": "5 G 2.5",
+    "od": "13.2 mm",
+    "copper": "120 kg/km",
+    "weight": "295 kg/km"
+  },
+  "1125407": {
+    "cores": "7 G 2.5",
+    "od": "14.3 mm",
+    "copper": "168 kg/km",
+    "weight": "373 kg/km"
+  },
+  "1125412": {
+    "cores": "12 G 2.5",
+    "od": "18.2 mm",
+    "copper": "288 kg/km",
+    "weight": "586 kg/km"
+  },
+  "1125418": {
+    "cores": "18 G 2.5",
+    "od": "21.4 mm",
+    "copper": "432 kg/km",
+    "weight": "823 kg/km"
+  },
+  "1125425": {
+    "cores": "25 G 2.5",
+    "od": "24.4 mm",
+    "copper": "600 kg/km",
+    "weight": "1093 kg/km"
+  },
+  "1125503": {
+    "cores": "3 G 4.0",
+    "od": "12.7 mm",
+    "copper": "115 kg/km",
+    "weight": "285 kg/km"
+  },
+  "1125504": {
+    "cores": "4 G 4.0",
+    "od": "14 mm",
+    "copper": "154 kg/km",
+    "weight": "348 kg/km"
+  },
+  "1125505": {
+    "cores": "5 G 4.0",
+    "od": "15.1 mm",
+    "copper": "192 kg/km",
+    "weight": "410 kg/km"
+  },
+  "1125507": {
+    "cores": "7 G 4.0",
+    "od": "16.4 mm",
+    "copper": "269 kg/km",
+    "weight": "519 kg/km"
+  },
+  "1125604": {
+    "cores": "4 G 6.0",
+    "od": "16.2 mm",
+    "copper": "230 kg/km",
+    "weight": "482 kg/km"
+  },
+  "1125605": {
+    "cores": "5 G 6.0",
+    "od": "17.7 mm",
+    "copper": "288 kg/km",
+    "weight": "579 kg/km"
+  },
+  "1125607": {
+    "cores": "7 G 6.0",
+    "od": "19.2 mm",
+    "copper": "403 kg/km",
+    "weight": "740 kg/km"
+  },
+  "1125614": {
+    "cores": "4 G 10.0",
+    "od": "19.4 mm",
+    "copper": "384 kg/km",
+    "weight": "731 kg/km"
+  },
+  "1125615": {
+    "cores": "5 G 10.0",
+    "od": "21.5 mm",
+    "copper": "480 kg/km",
+    "weight": "889 kg/km"
+  },
+  "1125617": {
+    "cores": "7 G 10.0",
+    "od": "23.4 mm",
+    "copper": "672 kg/km",
+    "weight": "1146 kg/km"
+  },
+  "1125624": {
+    "cores": "4 G 16.0",
+    "od": "22.4 mm",
+    "copper": "614 kg/km",
+    "weight": "1384 kg/km"
+  },
+  "1125625": {
+    "cores": "5 G 16.0",
+    "od": "24.6 mm",
+    "copper": "768 kg/km",
+    "weight": "1740 kg/km"
+  },
+  "1125626": {
+    "cores": "4 G 25.0",
+    "od": "26.9 mm",
+    "copper": "960 kg/km",
+    "weight": "1680 kg/km"
+  },
+  "1125630": {
+    "cores": "5 G 25.0",
+    "od": "30 mm",
+    "copper": "1200 kg/km",
+    "weight": "2050 kg/km"
+  },
+  "1125629": {
+    "cores": "4 G 35.0",
+    "od": "30.2 mm",
+    "copper": "1344 kg/km",
+    "weight": "2170 kg/km"
+  },
+  "1135628": {
+    "cores": "5 G 35.0",
+    "od": "33.2 mm",
+    "copper": "1901 kg/km",
+    "weight": "2710 kg/km"
+  },
+  "1135752": {
+    "cores": "2 x 0.5",
+    "od": "7 mm",
+    "copper": "41 kg/km",
+    "weight": "75 kg/km"
+  },
+  "1135003": {
+    "cores": "3 G 0.5",
+    "od": "7.3 mm",
+    "copper": "45.5 kg/km",
+    "weight": "83 kg/km"
+  },
+  "1135753": {
+    "cores": "3 x 0.5",
+    "od": "7.3 mm",
+    "copper": "45.5 kg/km",
+    "weight": "83 kg/km"
+  },
+  "1135004": {
+    "cores": "4 G 0.5",
+    "od": "7.9 mm",
+    "copper": "55 kg/km",
+    "weight": "99 kg/km"
+  },
+  "1135754": {
+    "cores": "4 x 0.5",
+    "od": "7.9 mm",
+    "copper": "55 kg/km",
+    "weight": "99 kg/km"
+  },
+  "1135005": {
+    "cores": "5 G 0.5",
+    "od": "8.4 mm",
+    "copper": "66 kg/km",
+    "weight": "112 kg/km"
+  },
+  "1135755": {
+    "cores": "5 x 0.5",
+    "od": "8.4 mm",
+    "copper": "66 kg/km",
+    "weight": "112 kg/km"
+  },
+  "1135007": {
+    "cores": "7 G 0.5",
+    "od": "8.9 mm",
+    "copper": "80.5 kg/km",
+    "weight": "132 kg/km"
+  },
+  "1135757": {
+    "cores": "7 x 0.5",
+    "od": "8.9 mm",
+    "copper": "80.5 kg/km",
+    "weight": "132 kg/km"
+  },
+  "1135012": {
+    "cores": "12 G 0.5",
+    "od": "11.3 mm",
+    "copper": "138.5 kg/km",
+    "weight": "202 kg/km"
+  },
+  "1135762": {
+    "cores": "12 x 0.5",
+    "od": "11.3 mm",
+    "copper": "138.5 kg/km",
+    "weight": "202 kg/km"
+  },
+  "1135018": {
+    "cores": "18 G 0.5",
+    "od": "13.3 mm",
+    "copper": "156.4 kg/km",
+    "weight": "289 kg/km"
+  },
+  "1135025": {
+    "cores": "25 G 0.5",
+    "od": "15.2 mm",
+    "copper": "250 kg/km",
+    "weight": "378 kg/km"
+  },
+  "1135030": {
+    "cores": "30 G 0.5",
+    "od": "16.1 mm",
+    "copper": "297 kg/km",
+    "weight": "429 kg/km"
+  },
+  "1135040": {
+    "cores": "40 G 0.5",
+    "od": "18.2 mm",
+    "copper": "343 kg/km",
+    "weight": "542 kg/km"
+  },
+  "1135802": {
+    "cores": "2 x 0.75",
+    "od": "7.4 mm",
+    "copper": "46 kg/km",
+    "weight": "86 kg/km"
+  },
+  "1135103": {
+    "cores": "3 G 0.75",
+    "od": "7.9 mm",
+    "copper": "57.9 kg/km",
+    "weight": "100 kg/km"
+  },
+  "1135803": {
+    "cores": "3 x 0.75",
+    "od": "7.9 mm",
+    "copper": "57.9 kg/km",
+    "weight": "100 kg/km"
+  },
+  "1135104": {
+    "cores": "4 G 0.75",
+    "od": "8.4 mm",
+    "copper": "64 kg/km",
+    "weight": "115 kg/km"
+  },
+  "1135804": {
+    "cores": "4 x 0.75",
+    "od": "8.4 mm",
+    "copper": "64 kg/km",
+    "weight": "115 kg/km"
+  },
+  "1135105": {
+    "cores": "5 G 0.75",
+    "od": "8.9 mm",
+    "copper": "77.4 kg/km",
+    "weight": "130 kg/km"
+  },
+  "1135805": {
+    "cores": "5 x 0.75",
+    "od": "8.9 mm",
+    "copper": "77.4 kg/km",
+    "weight": "130 kg/km"
+  },
+  "1135107": {
+    "cores": "7 G 0.75",
+    "od": "9.7 mm",
+    "copper": "102 kg/km",
+    "weight": "161 kg/km"
+  },
+  "1135807": {
+    "cores": "7 x 0.75",
+    "od": "9.7 mm",
+    "copper": "102 kg/km",
+    "weight": "161 kg/km"
+  },
+  "1135112": {
+    "cores": "12 G 0.75",
+    "od": "12.3 mm",
+    "copper": "177 kg/km",
+    "weight": "247 kg/km"
+  },
+  "1135812": {
+    "cores": "12 x 0.75",
+    "od": "12.3 mm",
+    "copper": "177 kg/km",
+    "weight": "247 kg/km"
+  },
+  "1135118": {
+    "cores": "18 G 0.75",
+    "od": "14.5 mm",
+    "copper": "243 kg/km",
+    "weight": "356 kg/km"
+  },
+  "1135818": {
+    "cores": "18 x 0.75",
+    "od": "14.5 mm",
+    "copper": "243 kg/km",
+    "weight": "356 kg/km"
+  },
+  "1135125": {
+    "cores": "25 G 0.75",
+    "od": "16.6 mm",
+    "copper": "307.3 kg/km",
+    "weight": "465 kg/km"
+  },
+  "1135134": {
+    "cores": "34 G 0.75",
+    "od": "18.9 mm",
+    "copper": "323.2 kg/km",
+    "weight": "601 kg/km"
+  },
+  "1135840": {
+    "cores": "40 x 0.75",
+    "od": "20.5 mm",
+    "copper": "369.4 kg/km",
+    "weight": "734 kg/km"
+  },
+  "1135141": {
+    "cores": "41 G 0.75",
+    "od": "20.6 mm",
+    "copper": "488 kg/km",
+    "weight": "728 kg/km"
+  },
+  "1135852": {
+    "cores": "2 x 1.0",
+    "od": "7.9 mm",
+    "copper": "56 kg/km",
+    "weight": "98 kg/km"
+  },
+  "1135203": {
+    "cores": "3 G 1.0",
+    "od": "8.2 mm",
+    "copper": "65.3 kg/km",
+    "weight": "111 kg/km"
+  },
+  "1135853": {
+    "cores": "3 x 1.0",
+    "od": "8.2 mm",
+    "copper": "65.3 kg/km",
+    "weight": "111 kg/km"
+  },
+  "1135204": {
+    "cores": "4 G 1.0",
+    "od": "8.7 mm",
+    "copper": "78.1 kg/km",
+    "weight": "130 kg/km"
+  },
+  "1135854": {
+    "cores": "4 x 1.0",
+    "od": "8.7 mm",
+    "copper": "78.1 kg/km",
+    "weight": "130 kg/km"
+  },
+  "1135205": {
+    "cores": "5 G 1.0",
+    "od": "9.5 mm",
+    "copper": "89.4 kg/km",
+    "weight": "153 kg/km"
+  },
+  "1135207": {
+    "cores": "7 G 1.0",
+    "od": "10.2 mm",
+    "copper": "113.3 kg/km",
+    "weight": "185 kg/km"
+  },
+  "1135212": {
+    "cores": "12 G 1.0",
+    "od": "13.3 mm",
+    "copper": "188.1 kg/km",
+    "weight": "307 kg/km"
+  },
+  "1135216": {
+    "cores": "16 G 1.0",
+    "od": "14.6 mm",
+    "copper": "216 kg/km",
+    "weight": "390 kg/km"
+  },
+  "1135218": {
+    "cores": "18 G 1.0",
+    "od": "15.5 mm",
+    "copper": "286 kg/km",
+    "weight": "418 kg/km"
+  },
+  "1135225": {
+    "cores": "25 G 1.0",
+    "od": "17.5 mm",
+    "copper": "388.5 kg/km",
+    "weight": "544 kg/km"
+  },
+  "1135234": {
+    "cores": "34 G 1.0",
+    "od": "20.3 mm",
+    "copper": "505 kg/km",
+    "weight": "738 kg/km"
+  },
+  "1135241": {
+    "cores": "41 G 1.0",
+    "od": "22 mm",
+    "copper": "578 kg/km",
+    "weight": "864 kg/km"
+  },
+  "1135250": {
+    "cores": "50 G 1.0",
+    "od": "23.8 mm",
+    "copper": "688 kg/km",
+    "weight": "1011 kg/km"
+  },
+  "1135902": {
+    "cores": "2 x 1.5",
+    "od": "8.5 mm",
+    "copper": "65 kg/km",
+    "weight": "117 kg/km"
+  },
+  "1135303": {
+    "cores": "3 G 1.5",
+    "od": "8.9 mm",
+    "copper": "83 kg/km",
+    "weight": "136 kg/km"
+  },
+  "1135903": {
+    "cores": "3 x 1.5",
+    "od": "8.9 mm",
+    "copper": "83 kg/km",
+    "weight": "136 kg/km"
+  },
+  "1135304": {
+    "cores": "4 G 1.5",
+    "od": "9.6 mm",
+    "copper": "100 kg/km",
+    "weight": "163 kg/km"
+  },
+  "1135904": {
+    "cores": "4 x 1.5",
+    "od": "9.6 mm",
+    "copper": "100 kg/km",
+    "weight": "163 kg/km"
+  },
+  "1135305": {
+    "cores": "5 G 1.5",
+    "od": "10.3 mm",
+    "copper": "125 kg/km",
+    "weight": "188 kg/km"
+  },
+  "1135905": {
+    "cores": "5 x 1.5",
+    "od": "10.3 mm",
+    "copper": "125 kg/km",
+    "weight": "188 kg/km"
+  },
+  "1135307": {
+    "cores": "7 G 1.5",
+    "od": "11.3 mm",
+    "copper": "149 kg/km",
+    "weight": "237 kg/km"
+  },
+  "1135907": {
+    "cores": "7 x 1.5",
+    "od": "11.3 mm",
+    "copper": "149 kg/km",
+    "weight": "237 kg/km"
+  },
+  "1135312": {
+    "cores": "12 G 1.5",
+    "od": "14.8 mm",
+    "copper": "280 kg/km",
+    "weight": "393 kg/km"
+  },
+  "1135318": {
+    "cores": "18 G 1.5",
+    "od": "17.2 mm",
+    "copper": "389 kg/km",
+    "weight": "538 kg/km"
+  },
+  "1135325": {
+    "cores": "25 G 1.5",
+    "od": "20.1 mm",
+    "copper": "535 kg/km",
+    "weight": "745 kg/km"
+  },
+  "1135334": {
+    "cores": "34 G 1.5",
+    "od": "22.8 mm",
+    "copper": "702 kg/km",
+    "weight": "964 kg/km"
+  },
+  "1135341": {
+    "cores": "41 G 1.5",
+    "od": "24.7 mm",
+    "copper": "844.6 kg/km",
+    "weight": "1123 kg/km"
+  },
+  "1135350": {
+    "cores": "50 G 1.5",
+    "od": "27.1 mm",
+    "copper": "1006 kg/km",
+    "weight": "1372 kg/km"
+  },
+  "1135402": {
+    "cores": "2 x 2.5",
+    "od": "9.9 mm",
+    "copper": "112 kg/km",
+    "weight": "165 kg/km"
+  },
+  "1135403": {
+    "cores": "3 G 2.5",
+    "od": "10.3 mm",
+    "copper": "146 kg/km",
+    "weight": "192 kg/km"
+  },
+  "1135404": {
+    "cores": "4 G 2.5",
+    "od": "11.3 mm",
+    "copper": "167 kg/km",
+    "weight": "233 kg/km"
+  },
+  "1135405": {
+    "cores": "5 G 2.5",
+    "od": "12.6 mm",
+    "copper": "200 kg/km",
+    "weight": "283 kg/km"
+  },
+  "1135407": {
+    "cores": "7 G 2.5",
+    "od": "13.9 mm",
+    "copper": "288 kg/km",
+    "weight": "371 kg/km"
+  },
+  "1135412": {
+    "cores": "12 G 2.5",
+    "od": "17.6 mm",
+    "copper": "477.3 kg/km",
+    "weight": "585 kg/km"
+  },
+  "1135502": {
+    "cores": "2 x 4.0",
+    "od": "11.4 mm",
+    "copper": "120 kg/km",
+    "weight": "247 kg/km"
+  },
+  "1135504": {
+    "cores": "4 G 4.0",
+    "od": "13.4 mm",
+    "copper": "237 kg/km",
+    "weight": "347 kg/km"
+  },
+  "1135505": {
+    "cores": "5 G 4.0",
+    "od": "14.7 mm",
+    "copper": "280 kg/km",
+    "weight": "413 kg/km"
+  },
+  "1135602": {
+    "cores": "2 x 6.0",
+    "od": "13.6 mm",
+    "copper": "180 kg/km",
+    "weight": "353 kg/km"
+  },
+  "1135604": {
+    "cores": "4 G 6.0",
+    "od": "15.8 mm",
+    "copper": "318 kg/km",
+    "weight": "485 kg/km"
+  },
+  "1135605": {
+    "cores": "5 G 6.0",
+    "od": "17.3 mm",
+    "copper": "441 kg/km",
+    "weight": "702 kg/km"
+  },
+  "1135607": {
+    "cores": "7 G 6.0",
+    "od": "18.8 mm",
+    "copper": "530 kg/km",
+    "weight": "950 kg/km"
+  },
+  "1135702": {
+    "cores": "2 x 10.0",
+    "od": "16.4 mm",
+    "copper": "256 kg/km",
+    "weight": "492 kg/km"
+  },
+  "1135615": {
+    "cores": "3 G 10.0",
+    "od": "17.4 mm",
+    "copper": "362.4 kg/km",
+    "weight": "507 kg/km"
+  },
+  "1135614": {
+    "cores": "4 G 10.0",
+    "od": "19 mm",
+    "copper": "518 kg/km",
+    "weight": "735 kg/km"
+  },
+  "1135616": {
+    "cores": "5 G 10.0",
+    "od": "21.3 mm",
+    "copper": "595 kg/km",
+    "weight": "847 kg/km"
+  },
+  "1135617": {
+    "cores": "7 G 10.0",
+    "od": "23.2 mm",
+    "copper": "796 kg/km",
+    "weight": "1039 kg/km"
+  },
+  "1135622": {
+    "cores": "2 x 16.0",
+    "od": "18.6 mm",
+    "copper": "390 kg/km",
+    "weight": "698 kg/km"
+  },
+  "1135624": {
+    "cores": "4 G 16.0",
+    "od": "22.2 mm",
+    "copper": "804 kg/km",
+    "weight": "1395 kg/km"
+  },
+  "1135623": {
+    "cores": "5 G 16.0",
+    "od": "24.4 mm",
+    "copper": "935 kg/km",
+    "weight": "1440 kg/km"
+  },
+  "1135626": {
+    "cores": "4 G 25.0",
+    "od": "26.9 mm",
+    "copper": "1161 kg/km",
+    "weight": "1730 kg/km"
+  },
+  "1135627": {
+    "cores": "5 G 25.0",
+    "od": "30 mm",
+    "copper": "1400 kg/km",
+    "weight": "2090 kg/km"
+  },
+  "1135625": {
+    "cores": "4 G 35.0",
+    "od": "30.2 mm",
+    "copper": "1543 kg/km",
+    "weight": "2210 kg/km"
+  },
+  "0028202": {
+    "cores": "2 x 0.14",
+    "od": "3.2 mm",
+    "copper": "2.7 kg/km",
+    "weight": "13.2 kg/km"
+  },
+  "0028203": {
+    "cores": "3 x 0.14",
+    "od": "3.4 mm",
+    "copper": "4.05 kg/km",
+    "weight": "16 kg/km"
+  },
+  "0028204": {
+    "cores": "4 x 0.14",
+    "od": "3.6 mm",
+    "copper": "5.4 kg/km",
+    "weight": "18.9 kg/km"
+  },
+  "0028205": {
+    "cores": "5 x 0.14",
+    "od": "3.9 mm",
+    "copper": "6.72 kg/km",
+    "weight": "22.2 kg/km"
+  },
+  "0028207": {
+    "cores": "7 x 0.14",
+    "od": "4.2 mm",
+    "copper": "9.45 kg/km",
+    "weight": "28.4 kg/km"
+  },
+  "0028208": {
+    "cores": "8 x 0.14",
+    "od": "4.9 mm",
+    "copper": "10.2 kg/km",
+    "weight": "35.2 kg/km"
+  },
+  "0028210": {
+    "cores": "10 x 0.14",
+    "od": "5.2 mm",
+    "copper": "13.5 kg/km",
+    "weight": "41.2 kg/km"
+  },
+  "0028212": {
+    "cores": "12 x 0.14",
+    "od": "5.6 mm",
+    "copper": "16.2 kg/km",
+    "weight": "48.4 kg/km"
+  },
+  "0028214": {
+    "cores": "14 x 0.14",
+    "od": "5.8 mm",
+    "copper": "18.9 kg/km",
+    "weight": "52.9 kg/km"
+  },
+  "0028216": {
+    "cores": "16 x 0.14",
+    "od": "6.1 mm",
+    "copper": "21.6 kg/km",
+    "weight": "59.1 kg/km"
+  },
+  "0028220": {
+    "cores": "20 x 0.14",
+    "od": "7 mm",
+    "copper": "27 kg/km",
+    "weight": "70.8 kg/km"
+  },
+  "0028225": {
+    "cores": "25 x 0.14",
+    "od": "7.8 mm",
+    "copper": "33.6 kg/km",
+    "weight": "87.2 kg/km"
+  },
+  "0028236": {
+    "cores": "36 x 0.14",
+    "od": "8.6 mm",
+    "copper": "48.6 kg/km",
+    "weight": "126.8 kg/km"
+  },
+  "0028237": {
+    "cores": "37 x 0.14",
+    "od": "8.9 mm",
+    "copper": "49.7 kg/km",
+    "weight": "118 kg/km"
+  },
+  "0028240": {
+    "cores": "40 x 0.14",
+    "od": "9.3 mm",
+    "copper": "54 kg/km",
+    "weight": "139.1 kg/km"
+  },
+  "0028250": {
+    "cores": "50 x 0.14",
+    "od": "10.4 mm",
+    "copper": "67.5 kg/km",
+    "weight": "170.9 kg/km"
+  },
+  "0028256": {
+    "cores": "56 x 0.14",
+    "od": "10.7 mm",
+    "copper": "78.4 kg/km",
+    "weight": "187 kg/km"
+  },
+  "0028302": {
+    "cores": "2 x 0.25",
+    "od": "3.8 mm",
+    "copper": "4.8 kg/km",
+    "weight": "18 kg/km"
+  },
+  "0028303": {
+    "cores": "3 x 0.25",
+    "od": "4 mm",
+    "copper": "7.2 kg/km",
+    "weight": "22 kg/km"
+  },
+  "0028304": {
+    "cores": "4 x 0.25",
+    "od": "4.3 mm",
+    "copper": "9.6 kg/km",
+    "weight": "26.2 kg/km"
+  },
+  "0028305": {
+    "cores": "5 x 0.25",
+    "od": "4.7 mm",
+    "copper": "12 kg/km",
+    "weight": "31 kg/km"
+  },
+  "0028306": {
+    "cores": "6 x 0.25",
+    "od": "5.1 mm",
+    "copper": "14.4 kg/km",
+    "weight": "39 kg/km"
+  },
+  "0028307": {
+    "cores": "7 x 0.25",
+    "od": "5.1 mm",
+    "copper": "16.8 kg/km",
+    "weight": "42 kg/km"
+  },
+  "0028308": {
+    "cores": "8 x 0.25",
+    "od": "6.2 mm",
+    "copper": "19.2 kg/km",
+    "weight": "49.2 kg/km"
+  },
+  "0028310": {
+    "cores": "10 x 0.25",
+    "od": "6.8 mm",
+    "copper": "24 kg/km",
+    "weight": "58 kg/km"
+  },
+  "0028312": {
+    "cores": "12 x 0.25",
+    "od": "7 mm",
+    "copper": "28.8 kg/km",
+    "weight": "67 kg/km"
+  },
+  "0028314": {
+    "cores": "14 x 0.25",
+    "od": "7.3 mm",
+    "copper": "33.6 kg/km",
+    "weight": "75.3 kg/km"
+  },
+  "0028316": {
+    "cores": "16 x 0.25",
+    "od": "7.7 mm",
+    "copper": "38.4 kg/km",
+    "weight": "84.3 kg/km"
+  },
+  "0028318": {
+    "cores": "18 x 0.25",
+    "od": "8.1 mm",
+    "copper": "43.2 kg/km",
+    "weight": "93 kg/km"
+  },
+  "0028320": {
+    "cores": "20 x 0.25",
+    "od": "8.6 mm",
+    "copper": "48 kg/km",
+    "weight": "102 kg/km"
+  },
+  "0028325": {
+    "cores": "25 x 0.25",
+    "od": "9.6 mm",
+    "copper": "60 kg/km",
+    "weight": "134 kg/km"
+  },
+  "0028330": {
+    "cores": "30 x 0.25",
+    "od": "10.3 mm",
+    "copper": "72 kg/km",
+    "weight": "155 kg/km"
+  },
+  "0028332": {
+    "cores": "32 x 0.25",
+    "od": "10.7 mm",
+    "copper": "76.8 kg/km",
+    "weight": "164 kg/km"
+  },
+  "0028336": {
+    "cores": "36 x 0.25",
+    "od": "11.1 mm",
+    "copper": "86.4 kg/km",
+    "weight": "182.2 kg/km"
+  },
+  "0028337": {
+    "cores": "37 x 0.25",
+    "od": "11.4 mm",
+    "copper": "88.8 kg/km",
+    "weight": "185 kg/km"
+  },
+  "0028340": {
+    "cores": "40 x 0.25",
+    "od": "12 mm",
+    "copper": "96.1 kg/km",
+    "weight": "200 kg/km"
+  },
+  "0028350": {
+    "cores": "50 x 0.25",
+    "od": "12.9 mm",
+    "copper": "120 kg/km",
+    "weight": "257.1 kg/km"
+  },
+  "0028402": {
+    "cores": "2 x 0.34",
+    "od": "4.2 mm",
+    "copper": "6.6 kg/km",
+    "weight": "25 kg/km"
+  },
+  "0028403": {
+    "cores": "3 x 0.34",
+    "od": "4.4 mm",
+    "copper": "9.9 kg/km",
+    "weight": "31 kg/km"
+  },
+  "0028404": {
+    "cores": "4 x 0.34",
+    "od": "4.8 mm",
+    "copper": "13.1 kg/km",
+    "weight": "43.2 kg/km"
+  },
+  "0028405": {
+    "cores": "5 x 0.34",
+    "od": "5.5 mm",
+    "copper": "16.5 kg/km",
+    "weight": "53.8 kg/km"
+  },
+  "0028406": {
+    "cores": "6 x 0.34",
+    "od": "5.9 mm",
+    "copper": "19.6 kg/km",
+    "weight": "55 kg/km"
+  },
+  "0028407": {
+    "cores": "7 x 0.34",
+    "od": "5.9 mm",
+    "copper": "22.8 kg/km",
+    "weight": "62 kg/km"
+  },
+  "0028408": {
+    "cores": "8 x 0.34",
+    "od": "7.1 mm",
+    "copper": "26.1 kg/km",
+    "weight": "73.1 kg/km"
+  },
+  "0028410": {
+    "cores": "10 x 0.34",
+    "od": "7.6 mm",
+    "copper": "32.6 kg/km",
+    "weight": "82 kg/km"
+  },
+  "0028412": {
+    "cores": "12 x 0.34",
+    "od": "7.8 mm",
+    "copper": "39.1 kg/km",
+    "weight": "102 kg/km"
+  },
+  "0028414": {
+    "cores": "14 x 0.34",
+    "od": "8.2 mm",
+    "copper": "45.7 kg/km",
+    "weight": "109 kg/km"
+  },
+  "0028416": {
+    "cores": "16 x 0.34",
+    "od": "8.7 mm",
+    "copper": "52 kg/km",
+    "weight": "127 kg/km"
+  },
+  "0028420": {
+    "cores": "20 x 0.34",
+    "od": "9.6 mm",
+    "copper": "65.2 kg/km",
+    "weight": "159.3 kg/km"
+  },
+  "0028421": {
+    "cores": "21 x 0.34",
+    "od": "10.4 mm",
+    "copper": "68.6 kg/km",
+    "weight": "167 kg/km"
+  },
+  "0028425": {
+    "cores": "25 x 0.34",
+    "od": "11.2 mm",
+    "copper": "81.6 kg/km",
+    "weight": "190 kg/km"
+  },
+  "0028430": {
+    "cores": "30 x 0.34",
+    "od": "11.6 mm",
+    "copper": "98 kg/km",
+    "weight": "226 kg/km"
+  },
+  "0028436": {
+    "cores": "36 x 0.34",
+    "od": "12.5 mm",
+    "copper": "118 kg/km",
+    "weight": "284 kg/km"
+  },
+  "0028440": {
+    "cores": "40 x 0.34",
+    "od": "13.5 mm",
+    "copper": "131 kg/km",
+    "weight": "317 kg/km"
+  },
+  "0028450": {
+    "cores": "50 x 0.34",
+    "od": "15 mm",
+    "copper": "163 kg/km",
+    "weight": "407 kg/km"
+  },
+  "0028502": {
+    "cores": "2 x 0.5",
+    "od": "4.7 mm",
+    "copper": "9.6 kg/km",
+    "weight": "30 kg/km"
+  },
+  "0028503": {
+    "cores": "3 x 0.5",
+    "od": "5 mm",
+    "copper": "14.4 kg/km",
+    "weight": "39 kg/km"
+  },
+  "0028504": {
+    "cores": "4 x 0.5",
+    "od": "5.6 mm",
+    "copper": "19.2 kg/km",
+    "weight": "49 kg/km"
+  },
+  "0028505": {
+    "cores": "5 x 0.5",
+    "od": "6.1 mm",
+    "copper": "24 kg/km",
+    "weight": "65 kg/km"
+  },
+  "0028507": {
+    "cores": "7 x 0.5",
+    "od": "6.9 mm",
+    "copper": "33.6 kg/km",
+    "weight": "82 kg/km"
+  },
+  "0028508": {
+    "cores": "8 x 0.5",
+    "od": "8 mm",
+    "copper": "38.4 kg/km",
+    "weight": "90 kg/km"
+  },
+  "0028510": {
+    "cores": "10 x 0.5",
+    "od": "8.6 mm",
+    "copper": "48 kg/km",
+    "weight": "117 kg/km"
+  },
+  "0028512": {
+    "cores": "12 x 0.5",
+    "od": "8.9 mm",
+    "copper": "58 kg/km",
+    "weight": "133 kg/km"
+  },
+  "0028516": {
+    "cores": "16 x 0.5",
+    "od": "10.2 mm",
+    "copper": "77 kg/km",
+    "weight": "170 kg/km"
+  },
+  "0028520": {
+    "cores": "20 x 0.5",
+    "od": "11.4 mm",
+    "copper": "96 kg/km",
+    "weight": "214 kg/km"
+  },
+  "0028525": {
+    "cores": "25 x 0.5",
+    "od": "12.7 mm",
+    "copper": "120 kg/km",
+    "weight": "265 kg/km"
+  },
+  "0028530": {
+    "cores": "30 x 0.5",
+    "od": "13.2 mm",
+    "copper": "144 kg/km",
+    "weight": "304 kg/km"
+  },
+  "0028540": {
+    "cores": "40 x 0.5",
+    "od": "15.8 mm",
+    "copper": "192 kg/km",
+    "weight": "392 kg/km"
+  },
+  "0028602": {
+    "cores": "2 x 0.75",
+    "od": "5.1 mm",
+    "copper": "14.4 kg/km",
+    "weight": "48 kg/km"
+  },
+  "0028603": {
+    "cores": "3 x 0.75",
+    "od": "5.6 mm",
+    "copper": "21.6 kg/km",
+    "weight": "57 kg/km"
+  },
+  "0028604": {
+    "cores": "4 x 0.75",
+    "od": "6.1 mm",
+    "copper": "28.8 kg/km",
+    "weight": "69 kg/km"
+  },
+  "0028605": {
+    "cores": "5 x 0.75",
+    "od": "6.9 mm",
+    "copper": "36 kg/km",
+    "weight": "78 kg/km"
+  },
+  "0028607": {
+    "cores": "7 x 0.75",
+    "od": "7.5 mm",
+    "copper": "50 kg/km",
+    "weight": "112 kg/km"
+  },
+  "0028608": {
+    "cores": "8 x 0.75",
+    "od": "8.7 mm",
+    "copper": "58 kg/km",
+    "weight": "126 kg/km"
+  },
+  "0028610": {
+    "cores": "10 x 0.75",
+    "od": "9.4 mm",
+    "copper": "72 kg/km",
+    "weight": "149 kg/km"
+  },
+  "0028612": {
+    "cores": "12 x 0.75",
+    "od": "10.1 mm",
+    "copper": "86 kg/km",
+    "weight": "176 kg/km"
+  },
+  "0028616": {
+    "cores": "16 x 0.75",
+    "od": "11.2 mm",
+    "copper": "115 kg/km",
+    "weight": "218 kg/km"
+  },
+  "0028620": {
+    "cores": "20 x 0.75",
+    "od": "12.4 mm",
+    "copper": "144 kg/km",
+    "weight": "274 kg/km"
+  },
+  "0028625": {
+    "cores": "25 x 0.75",
+    "od": "14 mm",
+    "copper": "180 kg/km",
+    "weight": "320 kg/km"
+  },
+  "0028702": {
+    "cores": "2 x 1.0",
+    "od": "5.6 mm",
+    "copper": "19.2 kg/km",
+    "weight": "55 kg/km"
+  },
+  "0028703": {
+    "cores": "3 x 1.0",
+    "od": "5.9 mm",
+    "copper": "29 kg/km",
+    "weight": "70 kg/km"
+  },
+  "0028704": {
+    "cores": "4 x 1.0",
+    "od": "6.4 mm",
+    "copper": "38.4 kg/km",
+    "weight": "79 kg/km"
+  },
+  "0028705": {
+    "cores": "5 x 1.0",
+    "od": "7.3 mm",
+    "copper": "48 kg/km",
+    "weight": "98 kg/km"
+  },
+  "0028802": {
+    "cores": "2 x 1.5",
+    "od": "6.2 mm",
+    "copper": "29 kg/km",
+    "weight": "74 kg/km"
+  },
+  "0028803": {
+    "cores": "3 x 1.5",
+    "od": "6.8 mm",
+    "copper": "43 kg/km",
+    "weight": "89 kg/km"
+  },
+  "0028804": {
+    "cores": "4 x 1.5",
+    "od": "7.4 mm",
+    "copper": "58 kg/km",
+    "weight": "105 kg/km"
+  },
+  "0034302": {
+    "cores": "2 x 0.14",
+    "od": "3.9 mm",
+    "copper": "12 kg/km",
+    "weight": "20 kg/km"
+  },
+  "0034303": {
+    "cores": "3 x 0.14",
+    "od": "4.1 mm",
+    "copper": "13 kg/km",
+    "weight": "28 kg/km"
+  },
+  "0034304": {
+    "cores": "4 x 0.14",
+    "od": "4.3 mm",
+    "copper": "14.3 kg/km",
+    "weight": "33 kg/km"
+  },
+  "0034305": {
+    "cores": "5 x 0.14",
+    "od": "4.6 mm",
+    "copper": "15.5 kg/km",
+    "weight": "38 kg/km"
+  },
+  "0034306": {
+    "cores": "6 x 0.14",
+    "od": "4.9 mm",
+    "copper": "18.2 kg/km",
+    "weight": "38 kg/km"
+  },
+  "0034307": {
+    "cores": "7 x 0.14",
+    "od": "4.9 mm",
+    "copper": "19 kg/km",
+    "weight": "49 kg/km"
+  },
+  "0034308": {
+    "cores": "8 x 0.14",
+    "od": "5.8 mm",
+    "copper": "21.2 kg/km",
+    "weight": "56 kg/km"
+  },
+  "0034310": {
+    "cores": "10 x 0.14",
+    "od": "6.1 mm",
+    "copper": "28.5 kg/km",
+    "weight": "66 kg/km"
+  },
+  "0034312": {
+    "cores": "12 x 0.14",
+    "od": "6.3 mm",
+    "copper": "30.4 kg/km",
+    "weight": "78 kg/km"
+  },
+  "0034314": {
+    "cores": "14 x 0.14",
+    "od": "6.7 mm",
+    "copper": "32 kg/km",
+    "weight": "80 kg/km"
+  },
+  "0034315": {
+    "cores": "15 x 0.14",
+    "od": "6.9 mm",
+    "copper": "37.8 kg/km",
+    "weight": "86 kg/km"
+  },
+  "0034316": {
+    "cores": "16 x 0.14",
+    "od": "7 mm",
+    "copper": "43 kg/km",
+    "weight": "90 kg/km"
+  },
+  "0034318": {
+    "cores": "18 x 0.14",
+    "od": "7.3 mm",
+    "copper": "48.8 kg/km",
+    "weight": "95 kg/km"
+  },
+  "0034320": {
+    "cores": "20 x 0.14",
+    "od": "7.7 mm",
+    "copper": "53.9 kg/km",
+    "weight": "100 kg/km"
+  },
+  "0034321": {
+    "cores": "21 x 0.14",
+    "od": "7.9 mm",
+    "copper": "55.5 kg/km",
+    "weight": "105 kg/km"
+  },
+  "0034324": {
+    "cores": "24 x 0.14",
+    "od": "8.3 mm",
+    "copper": "61 kg/km",
+    "weight": "112 kg/km"
+  },
+  "0034325": {
+    "cores": "25 x 0.14",
+    "od": "8.5 mm",
+    "copper": "63 kg/km",
+    "weight": "120 kg/km"
+  },
+  "0034328": {
+    "cores": "28 x 0.14",
+    "od": "8.5 mm",
+    "copper": "66.1 kg/km",
+    "weight": "141 kg/km"
+  },
+  "0034330": {
+    "cores": "30 x 0.14",
+    "od": "8.7 mm",
+    "copper": "69 kg/km",
+    "weight": "155 kg/km"
+  },
+  "0034336": {
+    "cores": "36 x 0.14",
+    "od": "9.3 mm",
+    "copper": "83 kg/km",
+    "weight": "170 kg/km"
+  },
+  "0034340": {
+    "cores": "40 x 0.14",
+    "od": "10.4 mm",
+    "copper": "87.5 kg/km",
+    "weight": "178 kg/km"
+  },
+  "0034344": {
+    "cores": "44 x 0.14",
+    "od": "10.7 mm",
+    "copper": "110.5 kg/km",
+    "weight": "185 kg/km"
+  },
+  "0034350": {
+    "cores": "50 x 0.14",
+    "od": "11.1 mm",
+    "copper": "122.5 kg/km",
+    "weight": "195 kg/km"
+  },
+  "0034402": {
+    "cores": "2 x 0.25",
+    "od": "4.5 mm",
+    "copper": "16 kg/km",
+    "weight": "32 kg/km"
+  },
+  "0034403": {
+    "cores": "3 x 0.25",
+    "od": "4.7 mm",
+    "copper": "21 kg/km",
+    "weight": "37 kg/km"
+  },
+  "0034404": {
+    "cores": "4 x 0.25",
+    "od": "5 mm",
+    "copper": "24 kg/km",
+    "weight": "41.3 kg/km"
+  },
+  "0034405": {
+    "cores": "5 x 0.25",
+    "od": "5.6 mm",
+    "copper": "29 kg/km",
+    "weight": "51.2 kg/km"
+  },
+  "0034406": {
+    "cores": "6 x 0.25",
+    "od": "6 mm",
+    "copper": "30 kg/km",
+    "weight": "58 kg/km"
+  },
+  "0034407": {
+    "cores": "7 x 0.25",
+    "od": "6 mm",
+    "copper": "37 kg/km",
+    "weight": "65 kg/km"
+  },
+  "0034408": {
+    "cores": "8 x 0.25",
+    "od": "7.1 mm",
+    "copper": "42 kg/km",
+    "weight": "73 kg/km"
+  },
+  "0034410": {
+    "cores": "10 x 0.25",
+    "od": "7.5 mm",
+    "copper": "46 kg/km",
+    "weight": "82 kg/km"
+  },
+  "0034412": {
+    "cores": "12 x 0.25",
+    "od": "7.7 mm",
+    "copper": "53 kg/km",
+    "weight": "98 kg/km"
+  },
+  "0034414": {
+    "cores": "14 x 0.25",
+    "od": "8 mm",
+    "copper": "59 kg/km",
+    "weight": "99 kg/km"
+  },
+  "0034415": {
+    "cores": "15 x 0.25",
+    "od": "8.3 mm",
+    "copper": "61 kg/km",
+    "weight": "111 kg/km"
+  },
+  "0034416": {
+    "cores": "16 x 0.25",
+    "od": "8.4 mm",
+    "copper": "64 kg/km",
+    "weight": "119 kg/km"
+  },
+  "0034418": {
+    "cores": "18 x 0.25",
+    "od": "8.8 mm",
+    "copper": "83 kg/km",
+    "weight": "125 kg/km"
+  },
+  "0034420": {
+    "cores": "20 x 0.25",
+    "od": "9.3 mm",
+    "copper": "88 kg/km",
+    "weight": "136 kg/km"
+  },
+  "0034421": {
+    "cores": "21 x 0.25",
+    "od": "9.6 mm",
+    "copper": "93 kg/km",
+    "weight": "161 kg/km"
+  },
+  "0034425": {
+    "cores": "25 x 0.25",
+    "od": "10.7 mm",
+    "copper": "114 kg/km",
+    "weight": "172 kg/km"
+  },
+  "0034428": {
+    "cores": "28 x 0.25",
+    "od": "10.8 mm",
+    "copper": "126 kg/km",
+    "weight": "181.1 kg/km"
+  },
+  "0034432": {
+    "cores": "32 x 0.25",
+    "od": "11.4 mm",
+    "copper": "138 kg/km",
+    "weight": "203 kg/km"
+  },
+  "0034436": {
+    "cores": "36 x 0.25",
+    "od": "11.8 mm",
+    "copper": "148 kg/km",
+    "weight": "220 kg/km"
+  },
+  "0034440": {
+    "cores": "40 x 0.25",
+    "od": "12.7 mm",
+    "copper": "157 kg/km",
+    "weight": "248 kg/km"
+  },
+  "0034450": {
+    "cores": "50 x 0.25",
+    "od": "13.8 mm",
+    "copper": "178 kg/km",
+    "weight": "318 kg/km"
+  },
+  "0034461": {
+    "cores": "61 x 0.25",
+    "od": "15 mm",
+    "copper": "205 kg/km",
+    "weight": "365.2 kg/km"
+  },
+  "0034502": {
+    "cores": "2 x 0.34",
+    "od": "4.9 mm",
+    "copper": "21 kg/km",
+    "weight": "37 kg/km"
+  },
+  "0034503": {
+    "cores": "3 x 0.34",
+    "od": "5.1 mm",
+    "copper": "27 kg/km",
+    "weight": "42 kg/km"
+  },
+  "0034504": {
+    "cores": "4 x 0.34",
+    "od": "5.7 mm",
+    "copper": "28 kg/km",
+    "weight": "52 kg/km"
+  },
+  "0034505": {
+    "cores": "5 x 0.34",
+    "od": "6.2 mm",
+    "copper": "30 kg/km",
+    "weight": "60 kg/km"
+  },
+  "0034506": {
+    "cores": "6 x 0.34",
+    "od": "6.8 mm",
+    "copper": "45 kg/km",
+    "weight": "64 kg/km"
+  },
+  "0034507": {
+    "cores": "7 x 0.34",
+    "od": "6.8 mm",
+    "copper": "48 kg/km",
+    "weight": "75 kg/km"
+  },
+  "0034508": {
+    "cores": "8 x 0.34",
+    "od": "7.8 mm",
+    "copper": "52 kg/km",
+    "weight": "94 kg/km"
+  },
+  "0034510": {
+    "cores": "10 x 0.34",
+    "od": "8.3 mm",
+    "copper": "74 kg/km",
+    "weight": "105 kg/km"
+  },
+  "0034512": {
+    "cores": "12 x 0.34",
+    "od": "8.5 mm",
+    "copper": "80 kg/km",
+    "weight": "123 kg/km"
+  },
+  "0034514": {
+    "cores": "14 x 0.34",
+    "od": "8.9 mm",
+    "copper": "86 kg/km",
+    "weight": "154 kg/km"
+  },
+  "0034515": {
+    "cores": "15 x 0.34",
+    "od": "9.2 mm",
+    "copper": "90 kg/km",
+    "weight": "155 kg/km"
+  },
+  "0034516": {
+    "cores": "16 x 0.34",
+    "od": "9.4 mm",
+    "copper": "94 kg/km",
+    "weight": "160 kg/km"
+  },
+  "0034518": {
+    "cores": "18 x 0.34",
+    "od": "10.2 mm",
+    "copper": "103 kg/km",
+    "weight": "173 kg/km"
+  },
+  "0034520": {
+    "cores": "20 x 0.34",
+    "od": "10.7 mm",
+    "copper": "112 kg/km",
+    "weight": "192 kg/km"
+  },
+  "0034521": {
+    "cores": "21 x 0.34",
+    "od": "11.1 mm",
+    "copper": "116 kg/km",
+    "weight": "199.2 kg/km"
+  },
+  "0034525": {
+    "cores": "25 x 0.34",
+    "od": "11.9 mm",
+    "copper": "135 kg/km",
+    "weight": "259 kg/km"
+  },
+  "0034528": {
+    "cores": "28 x 0.34",
+    "od": "12 mm",
+    "copper": "153 kg/km",
+    "weight": "280 kg/km"
+  },
+  "0034530": {
+    "cores": "30 x 0.34",
+    "od": "12.3 mm",
+    "copper": "159 kg/km",
+    "weight": "291.1 kg/km"
+  },
+  "0034532": {
+    "cores": "32 x 0.34",
+    "od": "13 mm",
+    "copper": "165 kg/km",
+    "weight": "305 kg/km"
+  },
+  "0034536": {
+    "cores": "36 x 0.34",
+    "od": "13.4 mm",
+    "copper": "179 kg/km",
+    "weight": "331 kg/km"
+  },
+  "0034540": {
+    "cores": "40 x 0.34",
+    "od": "14.8 mm",
+    "copper": "200 kg/km",
+    "weight": "365 kg/km"
+  },
+  "0034550": {
+    "cores": "50 x 0.34",
+    "od": "15.9 mm",
+    "copper": "235 kg/km",
+    "weight": "431 kg/km"
+  },
+  "0034602": {
+    "cores": "2 x 0.5",
+    "od": "5.6 mm",
+    "copper": "29 kg/km",
+    "weight": "47 kg/km"
+  },
+  "0034603": {
+    "cores": "3 x 0.5",
+    "od": "5.9 mm",
+    "copper": "38 kg/km",
+    "weight": "55 kg/km"
+  },
+  "0034604": {
+    "cores": "4 x 0.5",
+    "od": "6.3 mm",
+    "copper": "43 kg/km",
+    "weight": "70 kg/km"
+  },
+  "0034605": {
+    "cores": "5 x 0.5",
+    "od": "7 mm",
+    "copper": "51 kg/km",
+    "weight": "90 kg/km"
+  },
+  "0034606": {
+    "cores": "6 x 0.5",
+    "od": "7.6 mm",
+    "copper": "59 kg/km",
+    "weight": "104 kg/km"
+  },
+  "0034607": {
+    "cores": "7 x 0.5",
+    "od": "7.6 mm",
+    "copper": "65 kg/km",
+    "weight": "112 kg/km"
+  },
+  "0034608": {
+    "cores": "8 x 0.5",
+    "od": "8.7 mm",
+    "copper": "70 kg/km",
+    "weight": "120 kg/km"
+  },
+  "0034610": {
+    "cores": "10 x 0.5",
+    "od": "9.3 mm",
+    "copper": "88 kg/km",
+    "weight": "139 kg/km"
+  },
+  "0034612": {
+    "cores": "12 x 0.5",
+    "od": "9.6 mm",
+    "copper": "99 kg/km",
+    "weight": "177 kg/km"
+  },
+  "0034618": {
+    "cores": "18 x 0.5",
+    "od": "11.8 mm",
+    "copper": "134 kg/km",
+    "weight": "239 kg/km"
+  },
+  "0034620": {
+    "cores": "20 x 0.5",
+    "od": "12.1 mm",
+    "copper": "149 kg/km",
+    "weight": "276 kg/km"
+  },
+  "0034625": {
+    "cores": "25 x 0.5",
+    "od": "13.7 mm",
+    "copper": "211 kg/km",
+    "weight": "352 kg/km"
+  },
+  "0034630": {
+    "cores": "30 x 0.5",
+    "od": "14.5 mm",
+    "copper": "230 kg/km",
+    "weight": "397 kg/km"
+  },
+  "0034702": {
+    "cores": "2 x 0.75",
+    "od": "6 mm",
+    "copper": "38 kg/km",
+    "weight": "53 kg/km"
+  },
+  "0034703": {
+    "cores": "3 x 0.75",
+    "od": "6.3 mm",
+    "copper": "49 kg/km",
+    "weight": "65 kg/km"
+  },
+  "0034704": {
+    "cores": "4 x 0.75",
+    "od": "7 mm",
+    "copper": "58 kg/km",
+    "weight": "79 kg/km"
+  },
+  "0034705": {
+    "cores": "5 x 0.75",
+    "od": "7.6 mm",
+    "copper": "67 kg/km",
+    "weight": "109 kg/km"
+  },
+  "0034707": {
+    "cores": "7 x 0.75",
+    "od": "8.2 mm",
+    "copper": "100 kg/km",
+    "weight": "156 kg/km"
+  },
+  "0034710": {
+    "cores": "10 x 0.75",
+    "od": "10.5 mm",
+    "copper": "130 kg/km",
+    "weight": "187 kg/km"
+  },
+  "0034712": {
+    "cores": "12 x 0.75",
+    "od": "10.8 mm",
+    "copper": "154 kg/km",
+    "weight": "218 kg/km"
+  },
+  "0034718": {
+    "cores": "18 x 0.75",
+    "od": "13 mm",
+    "copper": "195 kg/km",
+    "weight": "327 kg/km"
+  },
+  "0034725": {
+    "cores": "25 x 0.75",
+    "od": "15.3 mm",
+    "copper": "280 kg/km",
+    "weight": "454 kg/km"
+  },
+  "0034730": {
+    "cores": "30 x 0.75",
+    "od": "15.8 mm",
+    "copper": "312 kg/km",
+    "weight": "486 kg/km"
+  },
+  "0034802": {
+    "cores": "2 x 1.0",
+    "od": "6.3 mm",
+    "copper": "43 kg/km",
+    "weight": "72 kg/km"
+  },
+  "0034803": {
+    "cores": "3 x 1.0",
+    "od": "6.8 mm",
+    "copper": "56 kg/km",
+    "weight": "90 kg/km"
+  },
+  "0034804": {
+    "cores": "4 x 1.0",
+    "od": "7.3 mm",
+    "copper": "68 kg/km",
+    "weight": "109 kg/km"
+  },
+  "0034805": {
+    "cores": "5 x 1.0",
+    "od": "8 mm",
+    "copper": "79 kg/km",
+    "weight": "126 kg/km"
+  },
+  "0034807": {
+    "cores": "7 x 1.0",
+    "od": "8.6 mm",
+    "copper": "118 kg/km",
+    "weight": "171 kg/km"
+  },
+  "0034810": {
+    "cores": "10 x 1.0",
+    "od": "11.1 mm",
+    "copper": "140 kg/km",
+    "weight": "228 kg/km"
+  },
+  "0034812": {
+    "cores": "12 x 1.0",
+    "od": "11.4 mm",
+    "copper": "168 kg/km",
+    "weight": "259 kg/km"
+  },
+  "0034818": {
+    "cores": "18 x 1.0",
+    "od": "13.4 mm",
+    "copper": "252 kg/km",
+    "weight": "389 kg/km"
+  },
+  "0034825": {
+    "cores": "25 x 1.0",
+    "od": "16.2 mm",
+    "copper": "335 kg/km",
+    "weight": "517 kg/km"
+  },
+  "0034902": {
+    "cores": "2 x 1.5",
+    "od": "7.1 mm",
+    "copper": "58 kg/km",
+    "weight": "90 kg/km"
+  },
+  "0034903": {
+    "cores": "3 x 1.5",
+    "od": "7.5 mm",
+    "copper": "74 kg/km",
+    "weight": "115 kg/km"
+  },
+  "0034904": {
+    "cores": "4 x 1.5",
+    "od": "8.1 mm",
+    "copper": "108 kg/km",
+    "weight": "129 kg/km"
+  },
+  "0034905": {
+    "cores": "5 x 1.5",
+    "od": "8.8 mm",
+    "copper": "129 kg/km",
+    "weight": "176 kg/km"
+  },
+  "0034907": {
+    "cores": "7 x 1.5",
+    "od": "9.5 mm",
+    "copper": "164 kg/km",
+    "weight": "220 kg/km"
+  },
+  "0034912": {
+    "cores": "12 x 1.5",
+    "od": "12.7 mm",
+    "copper": "254 kg/km",
+    "weight": "376 kg/km"
+  },
+  "0034918": {
+    "cores": "18 x 1.5",
+    "od": "15.3 mm",
+    "copper": "350 kg/km",
+    "weight": "519 kg/km"
+  },
+  "0034925": {
+    "cores": "25 x 1.5",
+    "od": "17.9 mm",
+    "copper": "550 kg/km",
+    "weight": "901 kg/km"
+  },
+  "0035101": {
+    "cores": "2 x 2 x 0.14",
+    "od": "4.5 mm",
+    "copper": "5.4 kg/km",
+    "weight": "25.5 kg/km"
+  },
+  "0035102": {
+    "cores": "3 x 2 x 0.14",
+    "od": "5 mm",
+    "copper": "8 kg/km",
+    "weight": "32 kg/km"
+  },
+  "0035103": {
+    "cores": "4 x 2 x 0.14",
+    "od": "5.6 mm",
+    "copper": "10.7 kg/km",
+    "weight": "38.5 kg/km"
+  },
+  "0035104": {
+    "cores": "5 x 2 x 0.14",
+    "od": "5.8 mm",
+    "copper": "13.4 kg/km",
+    "weight": "45.5 kg/km"
+  },
+  "0035105": {
+    "cores": "6 x 2 x 0.14",
+    "od": "6.3 mm",
+    "copper": "16.1 kg/km",
+    "weight": "51 kg/km"
+  },
+  "0035108": {
+    "cores": "10 x 2 x 0.14",
+    "od": "8.1 mm",
+    "copper": "26.9 kg/km",
+    "weight": "77.5 kg/km"
+  },
+  "0035110": {
+    "cores": "12 x 2 x 0.14",
+    "od": "8.3 mm",
+    "copper": "32.3 kg/km",
+    "weight": "94.5 kg/km"
+  },
+  "0035113": {
+    "cores": "16 x 2 x 0.14",
+    "od": "9.2 mm",
+    "copper": "43 kg/km",
+    "weight": "110.5 kg/km"
+  },
+  "0035160": {
+    "cores": "2 x 2 x 0.25",
+    "od": "5.7 mm",
+    "copper": "9.6 kg/km",
+    "weight": "38 kg/km"
+  },
+  "0035161": {
+    "cores": "3 x 2 x 0.25",
+    "od": "6.3 mm",
+    "copper": "14.4 kg/km",
+    "weight": "48 kg/km"
+  },
+  "0035162": {
+    "cores": "4 x 2 x 0.25",
+    "od": "7 mm",
+    "copper": "19.2 kg/km",
+    "weight": "59 kg/km"
+  },
+  "0035163": {
+    "cores": "6 x 2 x 0.25",
+    "od": "7.9 mm",
+    "copper": "28.8 kg/km",
+    "weight": "80 kg/km"
+  },
+  "0035164": {
+    "cores": "8 x 2 x 0.25",
+    "od": "9.3 mm",
+    "copper": "38.4 kg/km",
+    "weight": "98 kg/km"
+  },
+  "0035170": {
+    "cores": "2 x 2 x 0.5",
+    "od": "7.3 mm",
+    "copper": "19.2 kg/km",
+    "weight": "72 kg/km"
+  },
+  "0035171": {
+    "cores": "3 x 2 x 0.5",
+    "od": "8.1 mm",
+    "copper": "28.8 kg/km",
+    "weight": "83 kg/km"
+  },
+  "0035172": {
+    "cores": "4 x 2 x 0.5",
+    "od": "8.8 mm",
+    "copper": "38.4 kg/km",
+    "weight": "115 kg/km"
+  },
+  "0035174": {
+    "cores": "8 x 2 x 0.5",
+    "od": "12.3 mm",
+    "copper": "76.8 kg/km",
+    "weight": "206 kg/km"
+  },
+  "0035175": {
+    "cores": "10 x 2 x 0.5",
+    "od": "13.3 mm",
+    "copper": "96 kg/km",
+    "weight": "247 kg/km"
+  },
+  "0035131": {
+    "cores": "2 x 2 x 0.14",
+    "od": "5.3 mm",
+    "copper": "18.5 kg/km",
+    "weight": "39 kg/km"
+  },
+  "0035141": {
+    "cores": "3 x 2 x 0.14",
+    "od": "5.8 mm",
+    "copper": "23 kg/km",
+    "weight": "48 kg/km"
+  },
+  "0035132": {
+    "cores": "4 x 2 x 0.14",
+    "od": "6.2 mm",
+    "copper": "26.6 kg/km",
+    "weight": "54 kg/km"
+  },
+  "0035133": {
+    "cores": "6 x 2 x 0.14",
+    "od": "7.1 mm",
+    "copper": "48.5 kg/km",
+    "weight": "85 kg/km"
+  },
+  "0035150": {
+    "cores": "8 x 2 x 0.14",
+    "od": "8.2 mm",
+    "copper": "53.7 kg/km",
+    "weight": "97 kg/km"
+  },
+  "0035134": {
+    "cores": "10 x 2 x 0.14",
+    "od": "8.7 mm",
+    "copper": "59 kg/km",
+    "weight": "110 kg/km"
+  },
+  "0035135": {
+    "cores": "12 x 2 x 0.14",
+    "od": "8.9 mm",
+    "copper": "66 kg/km",
+    "weight": "142 kg/km"
+  },
+  "0035136": {
+    "cores": "16 x 2 x 0.14",
+    "od": "10.2 mm",
+    "copper": "79 kg/km",
+    "weight": "154 kg/km"
+  },
+  "0035142": {
+    "cores": "20 x 2 x 0.14",
+    "od": "11.3 mm",
+    "copper": "97 kg/km",
+    "weight": "184 kg/km"
+  },
+  "0035137": {
+    "cores": "25 x 2 x 0.14",
+    "od": "12.5 mm",
+    "copper": "113 kg/km",
+    "weight": "238 kg/km"
+  },
+  "0035800": {
+    "cores": "2 x 2 x 0.25",
+    "od": "6.3 mm",
+    "copper": "28 kg/km",
+    "weight": "54 kg/km"
+  },
+  "0035801": {
+    "cores": "3 x 2 x 0.25",
+    "od": "7.1 mm",
+    "copper": "39.6 kg/km",
+    "weight": "68.5 kg/km"
+  },
+  "0035802": {
+    "cores": "4 x 2 x 0.25",
+    "od": "7.6 mm",
+    "copper": "44.9 kg/km",
+    "weight": "81 kg/km"
+  },
+  "0035803": {
+    "cores": "6 x 2 x 0.25",
+    "od": "8.5 mm",
+    "copper": "69.5 kg/km",
+    "weight": "115 kg/km"
+  },
+  "0035804": {
+    "cores": "8 x 2 x 0.25",
+    "od": "10.3 mm",
+    "copper": "76.9 kg/km",
+    "weight": "130 kg/km"
+  },
+  "0035805": {
+    "cores": "10 x 2 x 0.25",
+    "od": "11 mm",
+    "copper": "102 kg/km",
+    "weight": "158 kg/km"
+  },
+  "0035806": {
+    "cores": "12 x 2 x 0.25",
+    "od": "11.3 mm",
+    "copper": "120 kg/km",
+    "weight": "190 kg/km"
+  },
+  "0035807": {
+    "cores": "16 x 2 x 0.25",
+    "od": "12.5 mm",
+    "copper": "146.5 kg/km",
+    "weight": "238 kg/km"
+  },
+  "0035808": {
+    "cores": "25 x 2 x 0.25",
+    "od": "16.1 mm",
+    "copper": "205 kg/km",
+    "weight": "344 kg/km"
+  },
+  "0035810": {
+    "cores": "2 x 2 x 0.5",
+    "od": "7.9 mm",
+    "copper": "48.1 kg/km",
+    "weight": "93 kg/km"
+  },
+  "0035811": {
+    "cores": "3 x 2 x 0.5",
+    "od": "8.7 mm",
+    "copper": "73.7 kg/km",
+    "weight": "116 kg/km"
+  },
+  "0035812": {
+    "cores": "4 x 2 x 0.5",
+    "od": "9.4 mm",
+    "copper": "82 kg/km",
+    "weight": "127 kg/km"
+  },
+  "0035813": {
+    "cores": "6 x 2 x 0.5",
+    "od": "11.1 mm",
+    "copper": "110 kg/km",
+    "weight": "198 kg/km"
+  },
+  "0035814": {
+    "cores": "8 x 2 x 0.5",
+    "od": "13.1 mm",
+    "copper": "139 kg/km",
+    "weight": "259 kg/km"
+  },
+  "0035816": {
+    "cores": "12 x 2 x 0.5",
+    "od": "14.9 mm",
+    "copper": "198.3 kg/km",
+    "weight": "354 kg/km"
+  },
+  "0035817": {
+    "cores": "16 x 2 x 0.5",
+    "od": "16.5 mm",
+    "copper": "240 kg/km",
+    "weight": "459 kg/km"
+  },
+  "0035820": {
+    "cores": "2 x 2 x 0.75",
+    "od": "8.5 mm",
+    "copper": "58 kg/km",
+    "weight": "106 kg/km"
+  },
+  "0035821": {
+    "cores": "3 x 2 x 0.75",
+    "od": "9.4 mm",
+    "copper": "84 kg/km",
+    "weight": "140 kg/km"
+  },
+  "0035822": {
+    "cores": "4 x 2 x 0.75",
+    "od": "10.7 mm",
+    "copper": "108 kg/km",
+    "weight": "179 kg/km"
+  },
+  "0035827": {
+    "cores": "5 x 2 x 0.75",
+    "od": "11.1 mm",
+    "copper": "126 kg/km",
+    "weight": "215 kg/km"
+  },
+  "0035823": {
+    "cores": "6 x 2 x 0.75",
+    "od": "12.1 mm",
+    "copper": "146 kg/km",
+    "weight": "246 kg/km"
+  },
+  "0035824": {
+    "cores": "8 x 2 x 0.75",
+    "od": "14.7 mm",
+    "copper": "180 kg/km",
+    "weight": "305 kg/km"
+  },
+  "0035825": {
+    "cores": "12 x 2 x 0.75",
+    "od": "16.2 mm",
+    "copper": "261 kg/km",
+    "weight": "456 kg/km"
+  },
+  "0035830": {
+    "cores": "2 x 2 x 1.0",
+    "od": "9 mm",
+    "copper": "84 kg/km",
+    "weight": "142 kg/km"
+  },
+  "0035831": {
+    "cores": "3 x 2 x 1.0",
+    "od": "10 mm",
+    "copper": "96 kg/km",
+    "weight": "173 kg/km"
+  },
+  "0035832": {
+    "cores": "4 x 2 x 1.0",
+    "od": "11.3 mm",
+    "copper": "121 kg/km",
+    "weight": "212 kg/km"
+  },
+  "0035836": {
+    "cores": "5 x 2 x 1.0",
+    "od": "11.8 mm",
+    "copper": "161 kg/km",
+    "weight": "266 kg/km"
+  },
+  "1119019": {
+    "cores": "19 G 0.50",
+    "od": "10.8 mm",
+    "copper": "91.2 kg/km",
+    "weight": "210 kg/km"
+  },
+  "1119227": {
+    "cores": "27 G 1.0",
+    "od": "15.4 mm",
+    "copper": "259.2 kg/km",
+    "weight": "480 kg/km"
+  },
+  "1119238": {
+    "cores": "19 G 1",
+    "od": "12.7 mm",
+    "copper": "182.4 kg/km",
+    "weight": "340 kg/km"
+  },
+  "1119242": {
+    "cores": "42 G 1",
+    "od": "19.1 mm",
+    "copper": "403.2 kg/km",
+    "weight": "695 kg/km"
+  },
+  "1119612": {
+    "cores": "2 x 10",
+    "od": "13.6 mm",
+    "copper": "192.0 kg/km",
+    "weight": "330 kg/km"
+  },
+  "1119643": {
+    "cores": "3 G 35",
+    "od": "26.4 mm",
+    "copper": "1008.0 kg/km",
+    "weight": "1350 kg/km"
+  },
+  "1135252": {
+    "cores": "65 G 1",
+    "od": "26.5 mm",
+    "copper": "772.0 kg/km",
+    "weight": "1300 kg/km"
+  },
+  "1135503": {
+    "cores": "3 G 4",
+    "od": "11.2 mm",
+    "copper": "145.0 kg/km",
+    "weight": "230 kg/km"
+  },
+  "0034711": {
+    "cores": "6 x 0.75",
+    "od": "8.2 mm",
+    "copper": "55.0 kg/km",
+    "weight": "125 kg/km"
+  },
+  "38007034": {
+    "cores": "2 x 0.50",
+    "od": "6.1 mm",
+    "copper": "9 kg/km",
+    "weight": "49 kg/km"
+  },
+  "38007035": {
+    "cores": "3 G 0.50",
+    "od": "6.5 mm",
+    "copper": "14 kg/km",
+    "weight": "58 kg/km"
+  },
+  "38007036": {
+    "cores": "4 G 0.50",
+    "od": "7.4 mm",
+    "copper": "19 kg/km",
+    "weight": "74 kg/km"
+  },
+  "38007042": {
+    "cores": "2 x 0.75",
+    "od": "7.1 mm",
+    "copper": "13 kg/km",
+    "weight": "66 kg/km"
+  },
+  "38007043": {
+    "cores": "3 G 0.75",
+    "od": "7.3 mm",
+    "copper": "20 kg/km",
+    "weight": "71 kg/km"
+  },
+  "38007045": {
+    "cores": "4 G 0.75",
+    "od": "7.9 mm",
+    "copper": "27 kg/km",
+    "weight": "88 kg/km"
+  },
+  "38007053": {
+    "cores": "2 x 1.00",
+    "od": "7.0 mm",
+    "copper": "17 kg/km",
+    "weight": "68 kg/km"
+  },
+  "38007054": {
+    "cores": "3 G 1.00",
+    "od": "7.4 mm",
+    "copper": "26 kg/km",
+    "weight": "80 kg/km"
+  },
+  "38007055": {
+    "cores": "4 G 1.00",
+    "od": "8.5 mm",
+    "copper": "35 kg/km",
+    "weight": "104 kg/km"
+  },
+  "38007064": {
+    "cores": "2 x 1.50",
+    "od": "8.1 mm",
+    "copper": "25 kg/km",
+    "weight": "91 kg/km"
+  },
+  "38007065": {
+    "cores": "3 G 1.50",
+    "od": "8.6 mm",
+    "copper": "38 kg/km",
+    "weight": "110 kg/km"
+  },
+  "38007066": {
+    "cores": "4 G 1.50",
+    "od": "9.8 mm",
+    "copper": "50 kg/km",
+    "weight": "141 kg/km"
+  },
+  "38007067": {
+    "cores": "5 x 1.50",
+    "od": "10.7 mm",
+    "copper": "63 kg/km",
+    "weight": "166 kg/km"
+  },
+  "38007074": {
+    "cores": "2 x 2.50",
+    "od": "9.2 mm",
+    "copper": "42 kg/km",
+    "weight": "126 kg/km"
+  },
+  "38007075": {
+    "cores": "3 G 2.50",
+    "od": "10.0 mm",
+    "copper": "63 kg/km",
+    "weight": "159 kg/km"
+  },
+  "38007076": {
+    "cores": "4 G 2.50",
+    "od": "11.3 mm",
+    "copper": "84 kg/km",
+    "weight": "203 kg/km"
+  },
+  "38007077": {
+    "cores": "5 x 2.50",
+    "od": "12.4 mm",
+    "copper": "106 kg/km",
+    "weight": "241 kg/km"
+  },
+  "38007081": {
+    "cores": "2 x 4",
+    "od": "10.4 mm",
+    "copper": "69 kg/km",
+    "weight": "195 kg/km"
+  },
+  "38007082": {
+    "cores": "3 G 4.00",
+    "od": "12.1 mm",
+    "copper": "105 kg/km",
+    "weight": "243 kg/km"
+  },
+  "38007083": {
+    "cores": "4 G 4.00",
+    "od": "13.5 mm",
+    "copper": "140 kg/km",
+    "weight": "302 kg/km"
+  },
+  "38007084": {
+    "cores": "4 G 35.00",
+    "od": "26.7 mm",
+    "copper": "1181 kg/km",
+    "weight": "1930 kg/km"
+  },
+  "38007092": {
+    "cores": "3 G 6.00",
+    "od": "13.1 mm",
+    "copper": "158 kg/km",
+    "weight": "340 kg/km"
+  },
+  "38007093": {
+    "cores": "4 G 6.00",
+    "od": "14.5 mm",
+    "copper": "211 kg/km",
+    "weight": "420 kg/km"
+  },
+  "38007094": {
+    "cores": "3 G 10.00",
+    "od": "16.9 mm",
+    "copper": "263 kg/km",
+    "weight": "540 kg/km"
+  },
+  "38007095": {
+    "cores": "4 G 10.00",
+    "od": "18.8 mm",
+    "copper": "346 kg/km",
+    "weight": "762 kg/km"
+  },
+  "38007096": {
+    "cores": "3 G 16.00",
+    "od": "21.6 mm",
+    "copper": "411 kg/km",
+    "weight": "1008.4 kg/km"
+  },
+  "38007097": {
+    "cores": "4 G 16.00",
+    "od": "19.2 mm",
+    "copper": "542 kg/km",
+    "weight": "950 kg/km"
+  },
+  "38000992": {
+    "cores": "4 G 50.00",
+    "od": "35.0 mm",
+    "copper": "1696 kg/km",
+    "weight": "2730 kg/km"
+  },
+  "38000997": {
+    "cores": "5 x 4",
+    "od": "14.8 mm",
+    "copper": "175 kg/km",
+    "weight": "358.6 kg/km"
+  },
+  "38001015": {
+    "cores": "5 x 6",
+    "od": "16.2 mm",
+    "copper": "263 kg/km",
+    "weight": "474 kg/km"
+  },
+  "38001016": {
+    "cores": "5 x 10",
+    "od": "21.0 mm",
+    "copper": "438 kg/km",
+    "weight": "789.2 kg/km"
+  },
+  "38001017": {
+    "cores": "5 x 16",
+    "od": "21.6 mm",
+    "copper": "686 kg/km",
+    "weight": "997 kg/km"
+  },
+  "38001018": {
+    "cores": "3 G 25.00",
+    "od": "24.5 mm",
+    "copper": "677 kg/km",
+    "weight": "1160.8 kg/km"
+  },
+  "38001019": {
+    "cores": "5 x 25",
+    "od": "30.5 mm",
+    "copper": "1129 kg/km",
+    "weight": "1803.2 kg/km"
+  },
+  "38001020": {
+    "cores": "3 G 35.00",
+    "od": "25.7 mm",
+    "copper": "895 kg/km",
+    "weight": "1456.5 kg/km"
+  },
+  "38001021": {
+    "cores": "5 x 35",
+    "od": "33.5 mm",
+    "copper": "1492 kg/km",
+    "weight": "2281 kg/km"
+  },
+  "38001022": {
+    "cores": "3 G 50.00",
+    "od": "31.5 mm",
+    "copper": "1272 kg/km",
+    "weight": "2130 kg/km"
+  },
+  "38001023": {
+    "cores": "4 G 50",
+    "od": "33.5 mm",
+    "copper": "1696 kg/km",
+    "weight": "2730 kg/km"
+  },
+  "38009040": {
+    "cores": "4 G 25.00",
+    "od": "25.3 mm",
+    "copper": "903 kg/km",
+    "weight": "1461 kg/km"
+  }
+}

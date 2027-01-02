@@ -1,0 +1,39 @@
+# Dependencies & build outputs
+node_modules/
+backend/node_modules/
+server/node_modules/
+build/
+dist/
+frontend/dist/
+coverage/
+.DS_Store
+*.log
+
+# Environment variables & confidential files
+.env
+.env.*
+**/.env
+**/.env.*
+!.env.example
+!frontend/.env.example
+!backend/.env.example
+*.pem
+*.key
+*.p12
+*.pfx
+*.secret
+*.credentials*
+secrets/
+.vercel
+
+# Local exports, reference archives, nested repos, and tool metadata
+/README.md
+*.zip
+Siddhi_Kabel_MERN_Backend_Schema.pdf
+.aistudio/
+siddhicorpration-main/
+ecommerce-sigma-smoky-94.vercel.app/
+fonts.googleapis.com/
+fonts.gstatic.com/
+Siddhi Kabel Corporation Pvt Ltd _ Industrial Electrical & Cable Solutions_files/
+Siddhi Kabel Corporation Pvt Ltd _ Industrial Electrical & Cable Solutions.html

@@ -1,0 +1,968 @@
+@import "tailwindcss";
+
+:root {
+  --primary: #d9232d;
+  --primary-hover: #be1d26;
+  --white: #ffffff;
+  --black: #000000;
+  --onyx-black: #3c3c3c;
+  --text-color: #3c3c3c;
+  --ghost-white: #efeff4;
+  --cultured: #f9f9fb;
+  --gainsboro: #dddde1;
+  --platinum: #e3e3e3;
+  --silver: #c4c4c4;
+  --spanish-gray: #979797;
+  --dark-gray: #6f6f6f;
+  --slimy-green: #0a7205;
+  --mint-cream: #f6fff5;
+  --blue-de-france: #086ac9;
+  --light-blue: #dbedfe;
+  --orange-red: #f5681e;
+  --champagne-pink: #ffebe0;
+  --misty-rose: #fae0e1;
+  --persian-green: #00a293;
+  --light-cyan: #e5fbfa;
+}
+
+@theme {
+  --color-brand-red: #d9232d;
+  --color-brand-red-dark: #be1d26;
+  --color-brand-slate: #111827;
+  --color-brand-border: #dce2ec;
+  --font-sans: "Inter", "Plus Jakarta Sans", system-ui, -apple-system, BlinkMacSystemFont, "Segoe UI", sans-serif;
+  --font-display: "Plus Jakarta Sans", "Inter", system-ui, sans-serif;
+  --font-mono: "JetBrains Mono", ui-monospace, SFMono-Regular, monospace;
+}
+
+@layer base {
+  html {
+    overflow-x: clip;
+  }
+
+  h1, h2, h3, h4, .font-display {
+    font-family: var(--font-display);
+    letter-spacing: -0.015em;
+  }
+
+  @media (prefers-reduced-motion: reduce) {
+    html {
+      scroll-behavior: auto;
+    }
+    *, *::before, *::after {
+      animation-duration: 0.01ms !important;
+      animation-iteration-count: 1 !important;
+      transition-duration: 0.01ms !important;
+    }
+  }
+
+  body {
+    background: linear-gradient(180deg, #f1f5fb 0%, #f8f2f5 46%, #f0f6fb 100%);
+    color: #1e293b;
+    font-family: var(--font-sans);
+    margin: 0;
+    padding: 0;
+    overflow-x: clip;
+    -webkit-font-smoothing: antialiased;
+    -moz-osx-font-smoothing: grayscale;
+  }
+}
+
+/* Precision Industrial Dot Matrix Texture */
+.bg-tech-grid {
+  background-image: radial-gradient(rgba(15, 23, 42, 0.065) 1px, transparent 1px);
+  background-size: 16px 16px;
+}
+
+@layer components {
+  /* Elevated Marketplace Section Container (Overridable by Light Pastel Gradients) */
+  .ecom-section {
+    background-color: #fbfcfe;
+    border: 1px solid rgba(214, 223, 237, 0.92);
+    border-radius: 12px;
+    box-shadow: 0 2px 6px rgba(15, 23, 42, 0.035), 0 10px 26px -12px rgba(15, 23, 42, 0.07);
+    transition: box-shadow 0.25s cubic-bezier(0.22, 1, 0.36, 1), border-color 0.2s ease;
+  }
+
+  /* Tactile E-Commerce Card System */
+  .ecom-card {
+    background-color: #ffffff;
+    border: 1px solid #e3e9f3;
+    border-radius: 10px;
+    box-shadow: 0 1px 3px rgba(15, 23, 42, 0.035);
+    transition:
+      transform 0.24s cubic-bezier(0.22, 1, 0.36, 1),
+      box-shadow 0.24s cubic-bezier(0.22, 1, 0.36, 1),
+      border-color 0.2s ease;
+  }
+
+  /* Crisp E-Commerce Tabular Pricing Typography */
+  .font-price {
+    font-family: var(--font-display);
+    font-variant-numeric: tabular-nums;
+    letter-spacing: -0.025em;
+  }
+}
+
+.ecom-card:hover {
+  transform: translateY(-3px);
+  border-color: #cbd5e6;
+  box-shadow: 0 14px 30px -10px rgba(15, 23, 42, 0.14), 0 4px 10px -3px rgba(217, 35, 45, 0.08);
+}
+
+.ecom-card:hover .ecom-card-img {
+  transform: scale(1.06);
+}
+
+.ecom-card-img {
+  transition: transform 0.32s cubic-bezier(0.22, 1, 0.36, 1);
+}
+
+/* Specular Spec-Shine Button Effect */
+.btn-shine {
+  position: relative;
+  overflow: hidden;
+  transition: transform 0.18s ease, box-shadow 0.2s ease, background-color 0.2s ease;
+}
+
+.btn-shine::after {
+  content: "";
+  position: absolute;
+  top: 0;
+  left: -120%;
+  width: 75%;
+  height: 100%;
+  background: linear-gradient(
+    110deg,
+    transparent 0%,
+    rgba(255, 255, 255, 0.28) 50%,
+    transparent 100%
+  );
+  transform: skewX(-18deg);
+  transition: left 0.55s cubic-bezier(0.22, 1, 0.36, 1);
+  pointer-events: none;
+}
+
+.btn-shine:hover::after {
+  left: 140%;
+}
+
+.btn-shine:hover {
+  transform: translateY(-1px);
+  box-shadow: 0 8px 18px -5px rgba(15, 23, 42, 0.24);
+}
+
+.btn-shine:active {
+  transform: translateY(0) scale(0.98);
+}
+
+/* Smooth Hero Auto-Advance Progress Indicator */
+@keyframes heroProgress {
+  from {
+    transform: scaleX(0);
+  }
+  to {
+    transform: scaleX(1);
+  }
+}
+
+.hero-progress-bar {
+  transform-origin: left center;
+  animation: heroProgress 5s linear forwards;
+}
+
+/* Seamless Infinite Horizontal Product Marquee (Right -> Left) */
+@keyframes spotlightMarquee {
+  0% {
+    transform: translate3d(0, 0, 0);
+  }
+  100% {
+    transform: translate3d(-50%, 0, 0);
+  }
+}
+
+.spotlight-marquee-viewport {
+  position: relative;
+  overflow-x: clip;
+  touch-action: pan-y;
+  -webkit-mask-image: linear-gradient(to right, transparent 0%, #000 16px, #000 calc(100% - 26px), transparent 100%);
+  mask-image: linear-gradient(to right, transparent 0%, #000 16px, #000 calc(100% - 26px), transparent 100%);
+}
+
+.spotlight-marquee-track {
+  display: flex;
+  width: max-content;
+  will-change: transform;
+  animation-name: spotlightMarquee;
+  animation-timing-function: linear;
+  animation-iteration-count: infinite;
+  animation-fill-mode: none;
+  backface-visibility: hidden;
+  -webkit-backface-visibility: hidden;
+}
+
+/* Pause cleanly on pointer hover (desktop only to avoid mobile sticky hover freeze) */
+@media (hover: hover) and (pointer: fine) {
+  .spotlight-marquee-viewport:hover .spotlight-marquee-track {
+    animation-play-state: paused;
+  }
+}
+
+.spotlight-marquee-viewport:focus-within .spotlight-marquee-track,
+.spotlight-marquee-track.is-paused {
+  animation-play-state: paused;
+}
+
+@media (prefers-reduced-motion: reduce) {
+  .spotlight-marquee-viewport {
+    overflow-x: auto;
+  }
+  .spotlight-marquee-track {
+    animation: none !important;
+    transform: none !important;
+  }
+  .spotlight-marquee-clone {
+    display: none !important;
+  }
+}
+
+@keyframes fadeIn {
+  from {
+    opacity: 0;
+    transform: translateY(5px);
+  }
+  to {
+    opacity: 1;
+    transform: translateY(0);
+  }
+}
+
+.animate-fadeIn {
+  animation: fadeIn 0.22s cubic-bezier(0.22, 1, 0.36, 1) forwards;
+}
+
+/* Floating Studio Hero Levitation */
+@keyframes heroFloat {
+  0%, 100% {
+    transform: translate3d(0, 0, 0);
+  }
+  50% {
+    transform: translate3d(0, -7px, 0);
+  }
+}
+
+.hero-float {
+  animation: heroFloat 5.6s ease-in-out infinite;
+}
+
+.hero-float:hover {
+  animation-play-state: paused;
+}
+
+/* Breathing Ambient Glow Aura */
+@keyframes auraPulse {
+  0%, 100% {
+    opacity: 0.55;
+    transform: scale(1);
+  }
+  50% {
+    opacity: 0.95;
+    transform: scale(1.1);
+  }
+}
+
+.aura-pulse {
+  animation: auraPulse 6.5s ease-in-out infinite;
+}
+
+/* Kinetic Slide-Up Entrance */
+@keyframes slideUpFade {
+  from {
+    opacity: 0;
+    transform: translate3d(0, 14px, 0);
+  }
+  to {
+    opacity: 1;
+    transform: translate3d(0, 0, 0);
+  }
+}
+
+.animate-slideUp {
+  animation: slideUpFade 0.42s cubic-bezier(0.22, 1, 0.36, 1) forwards;
+}
+
+/* Slow Synchronized Hero & Category Cross-Transition */
+@keyframes heroSlowFade {
+  0% {
+    opacity: 0;
+    transform: translate3d(0, 10px, 0) scale(0.985);
+  }
+  100% {
+    opacity: 1;
+    transform: translate3d(0, 0, 0) scale(1);
+  }
+}
+
+.hero-slow-transition {
+  animation: heroSlowFade 1.15s cubic-bezier(0.22, 1, 0.36, 1) forwards;
+}
+
+/* Dual-Layer Inner Content Scroll Inside Fixed Box Containers (Zero Blink) */
+@keyframes innerSlideIn {
+  0% {
+    opacity: 0;
+    transform: translate3d(24px, 0, 0);
+  }
+  100% {
+    opacity: 1;
+    transform: translate3d(0, 0, 0);
+  }
+}
+
+@keyframes innerSlideOut {
+  0% {
+    opacity: 1;
+    transform: translate3d(0, 0, 0);
+  }
+  100% {
+    opacity: 0;
+    transform: translate3d(-24px, 0, 0);
+  }
+}
+
+.inner-slide-in {
+  animation: innerSlideIn 0.8s cubic-bezier(0.22, 1, 0.36, 1) forwards;
+}
+
+.inner-slide-out {
+  animation: innerSlideOut 0.8s cubic-bezier(0.22, 1, 0.36, 1) forwards;
+  pointer-events: none;
+}
+
+/* Slow Dashed Orbital Ring Rotation */
+@keyframes spinOrbital {
+  from {
+    transform: rotate(0deg);
+  }
+  to {
+    transform: rotate(360deg);
+  }
+}
+
+.spin-orbital-hover {
+  transition: transform 0.6s ease, opacity 0.25s ease;
+}
+
+.group:hover .spin-orbital-hover {
+  animation: spinOrbital 14s linear infinite;
+}
+
+/* Iridescent Multi-Brand Flowing Top Ribbon */
+@keyframes spectrumFlow {
+  0% {
+    background-position: 0% 50%;
+  }
+  50% {
+    background-position: 100% 50%;
+  }
+  100% {
+    background-position: 0% 50%;
+  }
+}
+
+.spectrum-ribbon {
+  background: linear-gradient(90deg, #ff5900, #d9232d, #086ac9, #eab308, #7e22ce, #d9232d);
+}
+
+/* Diagonal Glass Sheen Sweep for Feature / Brand / Utility Cards */
+.card-sheen {
+  position: relative;
+  overflow: hidden;
+}
+
+.card-sheen::before {
+  content: "";
+  position: absolute;
+  top: 0;
+  left: -130%;
+  width: 65%;
+  height: 100%;
+  background: linear-gradient(
+    112deg,
+    transparent 0%,
+    rgba(255, 255, 255, 0.45) 50%,
+    transparent 100%
+  );
+  transform: skewX(-20deg);
+  transition: left 0.65s cubic-bezier(0.22, 1, 0.36, 1);
+  pointer-events: none;
+  z-index: 2;
+}
+
+.card-sheen:hover::before {
+  left: 145%;
+}
+
+/* Subtle Specular Gloss Sweep Inside Product Photo Pedestal */
+.card-stage-sheen {
+  position: relative;
+  overflow: hidden;
+}
+
+.card-stage-sheen::after {
+  content: "";
+  position: absolute;
+  inset: 0;
+  transform: translateX(-125%) skewX(-18deg);
+  background: linear-gradient(
+    90deg,
+    transparent 0%,
+    rgba(255, 255, 255, 0.58) 50%,
+    transparent 100%
+  );
+  transition: transform 0.62s cubic-bezier(0.22, 1, 0.36, 1);
+  pointer-events: none;
+}
+
+.group:hover .card-stage-sheen::after {
+  transform: translateX(135%) skewX(-18deg);
+}
+
+/* Animated Growing Link Underline */
+.nav-underline-link {
+  position: relative;
+  display: inline-block;
+}
+
+.nav-underline-link::after {
+  content: "";
+  position: absolute;
+  left: 0;
+  bottom: -1px;
+  width: 100%;
+  height: 1.5px;
+  background-color: #d9232d;
+  transform: scaleX(0);
+  transform-origin: right center;
+  transition: transform 0.25s cubic-bezier(0.22, 1, 0.36, 1);
+}
+
+.nav-underline-link:hover::after {
+  transform: scaleX(1);
+  transform-origin: left center;
+}
+
+/* Premium Scroll-Triggered Motion Choreography (GPU-composited, zero lingering hover delay) */
+@keyframes fxSlideFromLeft {
+  0% {
+    opacity: 0;
+    transform: translate3d(-38px, 0, 0) scale(0.98);
+  }
+  100% {
+    opacity: 1;
+    transform: translate3d(0, 0, 0) scale(1);
+  }
+}
+
+@keyframes fxSlideFromRight {
+  0% {
+    opacity: 0;
+    transform: translate3d(38px, 0, 0) scale(0.98);
+  }
+  100% {
+    opacity: 1;
+    transform: translate3d(0, 0, 0) scale(1);
+  }
+}
+
+@keyframes fxSlideUpSoft {
+  0% {
+    opacity: 0;
+    transform: translate3d(0, 28px, 0) scale(0.96);
+  }
+  100% {
+    opacity: 1;
+    transform: translate3d(0, 0, 0) scale(1);
+  }
+}
+
+@keyframes fxBlurUp {
+  0% {
+    opacity: 0;
+    transform: translate3d(0, 14px, 0) scale(0.985);
+  }
+  100% {
+    opacity: 1;
+    transform: translate3d(0, 0, 0) scale(1);
+  }
+}
+
+@keyframes fxPageEnter {
+  0% {
+    opacity: 0;
+    transform: translate3d(0, 12px, 0);
+  }
+  100% {
+    opacity: 1;
+    transform: translate3d(0, 0, 0);
+  }
+}
+
+.fx-page-enter {
+  animation: fxPageEnter 0.36s cubic-bezier(0.16, 1, 0.3, 1) both;
+}
+
+@keyframes fxZoomPop {
+  0% {
+    opacity: 0;
+    transform: translate3d(0, 16px, 0) scale(0.9);
+  }
+  65% {
+    opacity: 1;
+    transform: translate3d(0, -2px, 0) scale(1.015);
+  }
+  100% {
+    opacity: 1;
+    transform: translate3d(0, 0, 0) scale(1);
+  }
+}
+
+@keyframes fxTiltIn {
+  0% {
+    opacity: 0;
+    transform: perspective(900px) rotateX(6deg) translate3d(0, 26px, 0) scale(0.965);
+  }
+  100% {
+    opacity: 1;
+    transform: perspective(900px) rotateX(0deg) translate3d(0, 0, 0) scale(1);
+  }
+}
+
+@keyframes fxClipReveal {
+  0% {
+    opacity: 0;
+    clip-path: inset(0 100% 0 0);
+  }
+  100% {
+    opacity: 1;
+    clip-path: inset(0 0 0 0);
+  }
+}
+
+@keyframes fxStripeDraw {
+  0% {
+    transform: scaleX(0);
+  }
+  100% {
+    transform: scaleX(1);
+  }
+}
+
+@keyframes fxIconPop {
+  0% {
+    opacity: 0;
+    transform: scale(0.6) rotate(-12deg);
+  }
+  70% {
+    opacity: 1;
+    transform: scale(1.08) rotate(2deg);
+  }
+  100% {
+    opacity: 1;
+    transform: scale(1) rotate(0deg);
+  }
+}
+
+.reveal-section {
+  opacity: 0;
+  transform: translate3d(0, 22px, 0);
+  transition:
+    opacity 0.72s cubic-bezier(0.16, 1, 0.3, 1),
+    transform 0.72s cubic-bezier(0.16, 1, 0.3, 1);
+}
+
+.reveal-section.is-revealed {
+  opacity: 1;
+  transform: translate3d(0, 0, 0);
+}
+
+.reveal-left {
+  opacity: 0;
+  transform: translate3d(-34px, 0, 0);
+  transition:
+    opacity 0.72s cubic-bezier(0.16, 1, 0.3, 1),
+    transform 0.72s cubic-bezier(0.16, 1, 0.3, 1);
+}
+
+.reveal-left.is-revealed {
+  opacity: 1;
+  transform: translate3d(0, 0, 0);
+}
+
+/* Staggered child animations triggered by parent .is-revealed */
+.fx-stagger-left,
+.fx-stagger-right,
+.fx-stagger-up,
+.fx-blur-up,
+.fx-zoom-pop,
+.fx-tilt-in,
+.fx-clip-reveal,
+.fx-icon-pop {
+  opacity: 0;
+}
+
+.fx-stripe-draw {
+  transform-origin: left center;
+  transform: scaleX(0);
+}
+
+.is-revealed .fx-stagger-left {
+  animation: fxSlideFromLeft 0.72s cubic-bezier(0.16, 1, 0.3, 1) var(--fx-delay, 0ms) both;
+}
+
+.is-revealed .fx-stagger-right {
+  animation: fxSlideFromRight 0.72s cubic-bezier(0.16, 1, 0.3, 1) var(--fx-delay, 0ms) both;
+}
+
+.is-revealed .fx-stagger-up {
+  animation: fxSlideUpSoft 0.72s cubic-bezier(0.16, 1, 0.3, 1) var(--fx-delay, 0ms) both;
+}
+
+.is-revealed .fx-blur-up {
+  animation: fxBlurUp 0.68s cubic-bezier(0.16, 1, 0.3, 1) var(--fx-delay, 0ms) both;
+}
+
+.is-revealed .fx-zoom-pop {
+  animation: fxZoomPop 0.62s cubic-bezier(0.16, 1, 0.3, 1) var(--fx-delay, 0ms) both;
+}
+
+.is-revealed .fx-tilt-in {
+  animation: fxTiltIn 0.72s cubic-bezier(0.16, 1, 0.3, 1) var(--fx-delay, 0ms) both;
+}
+
+.is-revealed .fx-clip-reveal {
+  animation: fxClipReveal 0.78s cubic-bezier(0.16, 1, 0.3, 1) var(--fx-delay, 0ms) both;
+}
+
+.is-revealed .fx-stripe-draw {
+  animation: fxStripeDraw 0.85s cubic-bezier(0.16, 1, 0.3, 1) var(--fx-delay, 0ms) both;
+}
+
+.is-revealed .fx-icon-pop {
+  animation: fxIconPop 0.6s cubic-bezier(0.16, 1, 0.3, 1) var(--fx-delay, 0ms) both;
+}
+
+/* Immediate staggered mount effects (for above-the-fold strips) */
+.fx-mount-left {
+  animation: fxSlideFromLeft 0.72s cubic-bezier(0.16, 1, 0.3, 1) var(--fx-delay, 0ms) both;
+}
+
+.fx-mount-up {
+  animation: fxSlideUpSoft 0.72s cubic-bezier(0.16, 1, 0.3, 1) var(--fx-delay, 0ms) both;
+}
+
+.fx-mount-right {
+  animation: fxSlideFromRight 0.72s cubic-bezier(0.16, 1, 0.3, 1) var(--fx-delay, 0ms) both;
+}
+
+.fx-mount-zoom {
+  animation: fxZoomPop 0.56s cubic-bezier(0.16, 1, 0.3, 1) var(--fx-delay, 0ms) both;
+}
+
+.fx-mount-tilt {
+  animation: fxTiltIn 0.62s cubic-bezier(0.16, 1, 0.3, 1) var(--fx-delay, 0ms) both;
+}
+
+.fx-mount-blur {
+  animation: fxBlurUp 0.58s cubic-bezier(0.16, 1, 0.3, 1) var(--fx-delay, 0ms) both;
+}
+
+.fx-mount-stripe {
+  transform-origin: left center;
+  animation: fxStripeDraw 0.75s cubic-bezier(0.16, 1, 0.3, 1) var(--fx-delay, 0ms) both;
+}
+
+.fx-mount-icon {
+  animation: fxIconPop 0.54s cubic-bezier(0.16, 1, 0.3, 1) var(--fx-delay, 0ms) both;
+}
+
+/* Signature TrustStrip Instrument-Lock Choreography */
+@keyframes fxTrustLockIn {
+  0% {
+    opacity: 0;
+    transform: perspective(800px) translate3d(0, 20px, 0) rotateX(8deg) scale(0.96);
+  }
+  70% {
+    opacity: 1;
+    transform: perspective(800px) translate3d(0, -2px, 0) rotateX(-1deg) scale(1.01);
+  }
+  100% {
+    opacity: 1;
+    transform: perspective(800px) translate3d(0, 0, 0) rotateX(0deg) scale(1);
+  }
+}
+
+@keyframes fxBeamSweep {
+  0% {
+    transform: translateX(-120%) skewX(-22deg);
+    opacity: 0;
+  }
+  20% {
+    opacity: 0.7;
+  }
+  100% {
+    transform: translateX(260%) skewX(-22deg);
+    opacity: 0;
+  }
+}
+
+@keyframes fxOrbitSpinSlow {
+  from {
+    transform: rotate(0deg);
+  }
+  to {
+    transform: rotate(360deg);
+  }
+}
+
+.fx-trust-card {
+  opacity: 0;
+}
+
+.is-revealed .fx-trust-card {
+  animation: fxTrustLockIn 0.76s cubic-bezier(0.16, 1, 0.3, 1) var(--fx-delay, 0ms) both;
+}
+
+.fx-beam-sweep {
+  pointer-events: none;
+  position: absolute;
+  top: 0;
+  bottom: 0;
+  left: 0;
+  width: 34%;
+  background: linear-gradient(
+    90deg,
+    transparent 0%,
+    rgba(255, 255, 255, 0.75) 50%,
+    transparent 100%
+  );
+  transform: translateX(-120%) skewX(-22deg);
+  opacity: 0;
+  z-index: 3;
+}
+
+.is-revealed .fx-beam-sweep {
+  animation: fxBeamSweep 1.15s cubic-bezier(0.22, 1, 0.36, 1) 420ms 1 forwards;
+}
+
+.fx-orbit-ring {
+  animation: fxOrbitSpinSlow 16s linear infinite;
+}
+
+/* Signature Top Authorized Brands 3D Vault Fan-Out + Spotlight Focus */
+@keyframes fxVaultFanLeft {
+  0% {
+    opacity: 0;
+    transform: perspective(1000px) rotateY(-18deg) translate3d(-24px, 24px, 0) scale(0.92);
+  }
+  100% {
+    opacity: 1;
+    transform: perspective(1000px) rotateY(0deg) translate3d(0, 0, 0) scale(1);
+  }
+}
+
+@keyframes fxVaultFanCenter {
+  0% {
+    opacity: 0;
+    transform: perspective(1000px) rotateX(14deg) translate3d(0, 28px, 0) scale(0.9);
+  }
+  65% {
+    opacity: 1;
+    transform: perspective(1000px) rotateX(-2deg) translate3d(0, -3px, 0) scale(1.02);
+  }
+  100% {
+    opacity: 1;
+    transform: perspective(1000px) rotateX(0deg) translate3d(0, 0, 0) scale(1);
+  }
+}
+
+@keyframes fxVaultFanRight {
+  0% {
+    opacity: 0;
+    transform: perspective(1000px) rotateY(18deg) translate3d(24px, 24px, 0) scale(0.92);
+  }
+  100% {
+    opacity: 1;
+    transform: perspective(1000px) rotateY(0deg) translate3d(0, 0, 0) scale(1);
+  }
+}
+
+@keyframes fxVaultLogoSheen {
+  0% {
+    transform: translateX(-140%) skewX(-22deg);
+    opacity: 0;
+  }
+  25% {
+    opacity: 0.85;
+  }
+  100% {
+    transform: translateX(260%) skewX(-22deg);
+    opacity: 0;
+  }
+}
+
+.fx-vault-left,
+.fx-vault-center,
+.fx-vault-right {
+  opacity: 0;
+}
+
+.is-revealed .fx-vault-left {
+  animation: fxVaultFanLeft 0.78s cubic-bezier(0.16, 1, 0.3, 1) var(--fx-delay, 0ms) both;
+}
+
+.is-revealed .fx-vault-center {
+  animation: fxVaultFanCenter 0.78s cubic-bezier(0.16, 1, 0.3, 1) var(--fx-delay, 0ms) both;
+}
+
+.is-revealed .fx-vault-right {
+  animation: fxVaultFanRight 0.78s cubic-bezier(0.16, 1, 0.3, 1) var(--fx-delay, 0ms) both;
+}
+
+.fx-vault-sheen {
+  pointer-events: none;
+  position: absolute;
+  inset: 0;
+  width: 55%;
+  background: linear-gradient(
+    90deg,
+    transparent 0%,
+    rgba(255, 255, 255, 0.85) 50%,
+    transparent 100%
+  );
+  transform: translateX(-140%) skewX(-22deg);
+  opacity: 0;
+}
+
+.is-revealed .fx-vault-sheen {
+  animation: fxVaultLogoSheen 0.95s cubic-bezier(0.22, 1, 0.36, 1) var(--sheen-delay, 500ms) 1 forwards;
+}
+
+.brand-vault-card {
+  transition:
+    transform 0.28s cubic-bezier(0.16, 1, 0.3, 1),
+    opacity 0.28s ease,
+    border-color 0.24s ease,
+    box-shadow 0.28s ease;
+}
+
+.brand-vault-card:hover {
+  border-color: var(--brand-accent, #d9232d);
+  box-shadow:
+    0 18px 34px -14px color-mix(in srgb, var(--brand-accent, #d9232d) 38%, transparent),
+    0 0 0 1px color-mix(in srgb, var(--brand-accent, #d9232d) 45%, transparent);
+}
+
+@media (hover: hover) and (pointer: fine) {
+  .brand-vault-grid:hover .brand-vault-item:not(:hover) {
+    opacity: 0.68;
+    transform: scale(0.985);
+  }
+}
+
+.brand-vault-item {
+  transition: opacity 0.26s ease, transform 0.28s cubic-bezier(0.16, 1, 0.3, 1);
+}
+
+@media (prefers-reduced-motion: reduce) {
+  .reveal-section,
+  .reveal-left,
+  .fx-stagger-left,
+  .fx-stagger-right,
+  .fx-stagger-up,
+  .fx-blur-up,
+  .fx-zoom-pop,
+  .fx-tilt-in,
+  .fx-clip-reveal,
+  .fx-stripe-draw,
+  .fx-icon-pop,
+  .fx-mount-left,
+  .fx-mount-up,
+  .fx-mount-right,
+  .fx-mount-zoom,
+  .fx-mount-tilt,
+  .fx-mount-blur,
+  .fx-mount-stripe,
+  .fx-mount-icon,
+  .fx-page-enter,
+  .fx-trust-card,
+  .fx-beam-sweep,
+  .fx-orbit-ring,
+  .fx-vault-left,
+  .fx-vault-center,
+  .fx-vault-right,
+  .fx-vault-sheen,
+  .hero-slow-transition,
+  .inner-slide-in,
+  .inner-slide-out {
+    opacity: 1 !important;
+    transform: none !important;
+    filter: none !important;
+    clip-path: none !important;
+    animation: none !important;
+  }
+}
+
+.no-scrollbar::-webkit-scrollbar {
+  display: none;
+}
+
+.no-scrollbar {
+  -ms-overflow-style: none;
+  scrollbar-width: none;
+}
+
+::-webkit-scrollbar {
+  width: 7px;
+  height: 7px;
+}
+
+::-webkit-scrollbar-track {
+  background: #f4f5f8;
+}
+
+::-webkit-scrollbar-thumb {
+  background: #c5cad4;
+  border-radius: 9999px;
+}
+
+::-webkit-scrollbar-thumb:hover {
+  background: #9ca3af;
+}
+
+/* Print Layout: Quotation Only (Hide Header, Navbar, Footer, Floating Widgets & Browser Chrome Margins) */
+@page {
+  margin: 0;
+}
+
+@media print {
+  .no-print {
+    display: none !important;
+  }
+
+  html,
+  body {
+    background: #ffffff !important;
+    background-image: none !important;
+    margin: 0 !important;
+    padding: 8mm 10mm !important;
+    -webkit-print-color-adjust: exact;
+    print-color-adjust: exact;
+  }
+
+  body > #root > div {
+    background: #ffffff !important;
+    background-image: none !important;
+    min-height: auto !important;
+  }
+}
